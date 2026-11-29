@@ -6,7 +6,15 @@
     <description>Posts from t.me/usinterview</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 23:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:30:05 +0000</lastBuildDate>
+    <item>
+      <title>奈飞昂塞 https://www.1point3acres.com/bbs/thread-1198639-1-1.html #netflix 码农类Genera</title>
+      <link>https://t.me/usinterview/30705</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;奈飞昂塞&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1198639-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1198639-1-1.html&lt;/a&gt; &lt;a href="?q=%23netflix"&gt;#netflix&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;奈飞昂塞&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1198639-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1198639-1-1.html&lt;/a&gt; &lt;a href="?q=%23netflix"&gt;#netflix&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/usinterview/30705</guid>
+      <pubDate>Sun, 29 Nov 2026 00:30:05 +0000</pubDate>
+    </item>
     <item>
       <title>C1 PM Mini Case新鲜面经 https://www.1point3acres.com/bbs/thread-1198632-1-1.html #ca</title>
       <link>https://t.me/usinterview/30704</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Nvidia MLE 面经&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1198420-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1198420-1-1.html&lt;/a&gt; &lt;a href="?q=%23nvidia"&gt;#nvidia&lt;/a&gt; MachineLearningEng@全职 Onsite  在职跳槽&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/usinterview/30686</guid>
       <pubDate>Thu, 26 Nov 2026 06:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Roblox MLE system design https://www.1point3acres.com/bbs/thread-1198415-1-1.htm</title>
-      <link>https://t.me/usinterview/30685</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Roblox MLE system design&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1198415-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1198415-1-1.html&lt;/a&gt; &lt;a href="?q=%23roblox"&gt;#roblox&lt;/a&gt; MachineLearningEng@全职 技术电面  在职跳槽&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Roblox MLE system design&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1198415-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1198415-1-1.html&lt;/a&gt; &lt;a href="?q=%23roblox"&gt;#roblox&lt;/a&gt; MachineLearningEng@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/usinterview/30685</guid>
-      <pubDate>Thu, 26 Nov 2026 05:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
