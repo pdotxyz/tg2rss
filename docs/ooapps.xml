@@ -6,7 +6,15 @@
     <description>Posts from t.me/ooapps</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 23:42:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:50:14 +0000</lastBuildDate>
+    <item>
+      <title>https://t.me/ooapps/11661 https://t.me/ooapps/11669</title>
+      <link>https://t.me/ooapps/12230</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://t.me/ooapps/11661" rel="noopener" target="_blank"&gt;https://t.me/ooapps/11661&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://t.me/ooapps/11669" rel="noopener" target="_blank"&gt;https://t.me/ooapps/11669&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://t.me/ooapps/11661" rel="noopener" target="_blank"&gt;https://t.me/ooapps/11661&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://t.me/ooapps/11669" rel="noopener" target="_blank"&gt;https://t.me/ooapps/11669&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/ooapps/12230</guid>
+      <pubDate>Tue, 01 Dec 2026 00:50:14 +0000</pubDate>
+    </item>
     <item>
       <title>PageVale: PDF Toolkit PDF 工具箱 #IAP #内购限免 https://apps.apple.com/app/id6823207435</title>
       <link>https://t.me/ooapps/12229</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;KSPlayer - Tracy&lt;br/&gt;多源视频播放器&lt;br/&gt;&lt;br/&gt;&lt;a href="?q=%23LTF"&gt;#LTF&lt;/a&gt; &lt;a href="?q=%23%E6%9C%AC%E4%BD%93%E9%99%90%E5%85%8D"&gt;#本体限免&lt;/a&gt; &lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id6450770064" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id6450770064&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;oO Links: &lt;a href="http://kee.so/oops" rel="noopener" target="_blank"&gt;kee.so/oops&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/ooapps/12210</guid>
       <pubDate>Mon, 30 Nov 2026 01:15:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Push Up Counter 俯卧撑摄像头计数器 #LTF #本体限免 https://apps.apple.com/app/id6758037844 oO </title>
-      <link>https://t.me/ooapps/12209</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Push Up Counter&lt;br/&gt;俯卧撑摄像头计数器&lt;br/&gt;&lt;br/&gt;&lt;a href="?q=%23LTF"&gt;#LTF&lt;/a&gt; &lt;a href="?q=%23%E6%9C%AC%E4%BD%93%E9%99%90%E5%85%8D"&gt;#本体限免&lt;/a&gt; &lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id6758037844" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id6758037844&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;oO Links: &lt;a href="http://kee.so/oops" rel="noopener" target="_blank"&gt;kee.so/oops&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Push Up Counter&lt;br/&gt;俯卧撑摄像头计数器&lt;br/&gt;&lt;br/&gt;&lt;a href="?q=%23LTF"&gt;#LTF&lt;/a&gt; &lt;a href="?q=%23%E6%9C%AC%E4%BD%93%E9%99%90%E5%85%8D"&gt;#本体限免&lt;/a&gt; &lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id6758037844" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id6758037844&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;oO Links: &lt;a href="http://kee.so/oops" rel="noopener" target="_blank"&gt;kee.so/oops&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/ooapps/12209</guid>
-      <pubDate>Mon, 30 Nov 2026 01:07:21 +0000</pubDate>
     </item>
   </channel>
 </rss>
