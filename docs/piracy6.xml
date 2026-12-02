@@ -6,7 +6,15 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 11:26:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:45:59 +0000</lastBuildDate>
+    <item>
+      <title>在学习物理或微积分中遇到难以理解的概念时，最不想看到的就是一大段文字。这时候就希望有人能拿起马克笔，把原理画出来解释清楚，并可随时打断。 Synapseit 就</title>
+      <link>https://t.me/piracy6/36932</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;在学习物理或微积分中遇到难以理解的概念时，最不想看到的就是一大段文字。这时候就希望有人能拿起马克笔，把原理画出来解释清楚，并可随时打断。&lt;br/&gt;&lt;br/&gt;&lt;a href="https://synapseit.app/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Synapseit&lt;/a&gt;就是这么个东西，由一名高三的学生开发。&lt;br/&gt;&lt;br/&gt;你发给它一道包含图表的物理题，结果它：&lt;br/&gt;&lt;br/&gt;●从头开始，一步一步地重建图表&lt;br/&gt;●口头解释它正在画什么以及为什么画&lt;br/&gt;●边讲解边指出图表中的特定部分&lt;br/&gt;●循序渐进地讲解概念和数学原理&lt;br/&gt;●将这一教训贯穿到最终解决方案中&lt;br/&gt;&lt;br/&gt;所有内容都是现场生成，没有任何预先录制的内容。可以随时打断、提问，甚至可以在同一块白板上涂涂画画。&lt;br/&gt;&lt;br/&gt;Synapse 还提供 AP 模拟考试、简答题反馈、记忆卡、个性化测验等。&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;在学习物理或微积分中遇到难以理解的概念时，最不想看到的就是一大段文字。这时候就希望有人能拿起马克笔，把原理画出来解释清楚，并可随时打断。&lt;br/&gt;&lt;br/&gt;&lt;a href="https://synapseit.app/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Synapseit&lt;/a&gt;就是这么个东西，由一名高三的学生开发。&lt;br/&gt;&lt;br/&gt;你发给它一道包含图表的物理题，结果它：&lt;br/&gt;&lt;br/&gt;●从头开始，一步一步地重建图表&lt;br/&gt;●口头解释它正在画什么以及为什么画&lt;br/&gt;●边讲解边指出图表中的特定部分&lt;br/&gt;●循序渐进地讲解概念和数学原理&lt;br/&gt;●将这一教训贯穿到最终解决方案中&lt;br/&gt;&lt;br/&gt;所有内容都是现场生成，没有任何预先录制的内容。可以随时打断、提问，甚至可以在同一块白板上涂涂画画。&lt;br/&gt;&lt;br/&gt;Synapse 还提供 AP 模拟考试、简答题反馈、记忆卡、个性化测验等。&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/36932</guid>
+      <pubDate>Wed, 02 Dec 2026 05:45:59 +0000</pubDate>
+    </item>
     <item>
       <title>群主，我想投稿可以吗？我做了一个类 Folo 的Rss开源阅读器，自己稳定用了几个月，很稳定了，有插件系统、自动化规则、智能代理、RSSHub、移动端（PWA）</title>
       <link>https://t.me/piracy6/36931</link>
