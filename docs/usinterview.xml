@@ -6,7 +6,15 @@
     <description>Posts from t.me/usinterview</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 01:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:30:07 +0000</lastBuildDate>
+    <item>
+      <title>Waymo MLE 店面挂经，NumPy 手写 softmax、multihead attention 和 CNN https://www.1point3acr</title>
+      <link>https://t.me/usinterview/30769</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Waymo MLE 店面挂经，NumPy 手写 softmax、multihead attention 和 CNN&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199331-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199331-1-1.html&lt;/a&gt; &lt;a href="?q=%23waymo"&gt;#waymo&lt;/a&gt; MachineLearningEng@全职 技术电面  在职跳槽&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Waymo MLE 店面挂经，NumPy 手写 softmax、multihead attention 和 CNN&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199331-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199331-1-1.html&lt;/a&gt; &lt;a href="?q=%23waymo"&gt;#waymo&lt;/a&gt; MachineLearningEng@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/usinterview/30769</guid>
+      <pubDate>Fri, 04 Dec 2026 02:30:07 +0000</pubDate>
+    </item>
     <item>
       <title>Figma SDE 高频 Coding 四题思路总结 + 最新 Q3 2026 财报重点与面试参考 https://www.1point3acres.com/b</title>
       <link>https://t.me/usinterview/30768</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;coinbase莫名其妙的hm面挂经&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199204-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199204-1-1.html&lt;/a&gt; &lt;a href="?q=%23coinbase"&gt;#coinbase&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/usinterview/30750</guid>
       <pubDate>Thu, 03 Dec 2026 03:00:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rippling phone screen https://www.1point3acres.com/bbs/thread-1199194-1-1.html #</title>
-      <link>https://t.me/usinterview/30749</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Rippling phone screen&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199194-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199194-1-1.html&lt;/a&gt; &lt;a href="?q=%23rippling"&gt;#rippling&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Rippling phone screen&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199194-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199194-1-1.html&lt;/a&gt; &lt;a href="?q=%23rippling"&gt;#rippling&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/usinterview/30749</guid>
-      <pubDate>Thu, 03 Dec 2026 02:30:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
