@@ -6,7 +6,15 @@
     <description>Posts from t.me/v2rayAgentChannel</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 11:54:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:41:55 +0000</lastBuildDate>
+    <item>
+      <title>dmit现在出账单很早，记得出了就续费。立省7 800。</title>
+      <link>https://t.me/v2rayAgentChannel/2195</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;dmit现在出账单很早，记得出了就续费。立省7 800。&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;dmit现在出账单很早，记得出了就续费。立省7 800。&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/v2rayAgentChannel/2195</guid>
+      <pubDate>Fri, 04 Dec 2026 03:41:55 +0000</pubDate>
+    </item>
     <item>
       <title>Release v3.5.44· mack-a/v2ray-agent 已开通X，欢迎关注 #更新日志 fix(脚本): 同步 SOCKS5 落地机与分流规则 </title>
       <link>https://t.me/v2rayAgentChannel/2194</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;大佬们，有没有稳定的Opus5.5渠道。&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/v2rayAgentChannel/2147</guid>
       <pubDate>Tue, 13 Oct 2026 02:59:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>最近有什么新技术和新玩法吗？（沉迷Ai中</title>
-      <link>https://t.me/v2rayAgentChannel/2146</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;最近有什么新技术和新玩法吗？（沉迷Ai中&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;最近有什么新技术和新玩法吗？（沉迷Ai中&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/v2rayAgentChannel/2146</guid>
-      <pubDate>Mon, 12 Oct 2026 10:40:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
