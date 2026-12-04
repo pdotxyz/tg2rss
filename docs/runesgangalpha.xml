@@ -6,7 +6,15 @@
     <description>Posts from t.me/runesgangalpha</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 26 Nov 2026 04:28:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:41:15 +0000</lastBuildDate>
+    <item>
+      <title>想参加一个早期活动，先看自己能不能做、要付出多少 打开机会雷达，不用登录就能先按赛道和费用筛一轮。点开一条，先看资格、成本、截止和来源。能快速找到要核对的原文，</title>
+      <link>https://t.me/runesgangalpha/172</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;想参加一个早期活动，先看自己能不能做、要付出多少&lt;br/&gt;&lt;br/&gt;打开机会雷达，不用登录就能先按赛道和费用筛一轮。点开一条，先看资格、成本、截止和来源。能快速找到要核对的原文，也能知道哪些信息还缺，省得翻完几个群才发现报不了。&lt;br/&gt;&lt;br/&gt;拿 2026 年 12 月 4 日的公开页举例。104 条开放线索里，点「更多筛选 → 参与成本 → 免费参与」，这次筛出 8 条。同一页面的「已核验可操作」显示 0 条，筛出的列表里还能看到「持仓／钱包资格待核验」的状态。&lt;br/&gt;&lt;br/&gt;下次打开一条线索，可以照这四项核。&lt;br/&gt;&lt;br/&gt;• 入口。回项目官网或官号，找到这一轮的原始规则。&lt;br/&gt;• 资格。核对地区、钱包、持仓或名额条件。&lt;br/&gt;• 成本。把报名费、链上手续费和需要占用的资金分别算清。&lt;br/&gt;• 截止。分别看报名和完成时间，留意官方原文的时区。&lt;br/&gt;&lt;br/&gt;页面缺哪项就去原文补哪项。原文也没写清，就先把这条留给下一轮核验。&lt;br/&gt;&lt;br/&gt;机会雷达公开页&lt;br/&gt;&lt;a href="https://leolabs.me/radar/" rel="noopener" target="_blank"&gt;https://leolabs.me/radar/&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;想参加一个早期活动，先看自己能不能做、要付出多少&lt;br/&gt;&lt;br/&gt;打开机会雷达，不用登录就能先按赛道和费用筛一轮。点开一条，先看资格、成本、截止和来源。能快速找到要核对的原文，也能知道哪些信息还缺，省得翻完几个群才发现报不了。&lt;br/&gt;&lt;br/&gt;拿 2026 年 12 月 4 日的公开页举例。104 条开放线索里，点「更多筛选 → 参与成本 → 免费参与」，这次筛出 8 条。同一页面的「已核验可操作」显示 0 条，筛出的列表里还能看到「持仓／钱包资格待核验」的状态。&lt;br/&gt;&lt;br/&gt;下次打开一条线索，可以照这四项核。&lt;br/&gt;&lt;br/&gt;• 入口。回项目官网或官号，找到这一轮的原始规则。&lt;br/&gt;• 资格。核对地区、钱包、持仓或名额条件。&lt;br/&gt;• 成本。把报名费、链上手续费和需要占用的资金分别算清。&lt;br/&gt;• 截止。分别看报名和完成时间，留意官方原文的时区。&lt;br/&gt;&lt;br/&gt;页面缺哪项就去原文补哪项。原文也没写清，就先把这条留给下一轮核验。&lt;br/&gt;&lt;br/&gt;机会雷达公开页&lt;br/&gt;&lt;a href="https://leolabs.me/radar/" rel="noopener" target="_blank"&gt;https://leolabs.me/radar/&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/runesgangalpha/172</guid>
+      <pubDate>Fri, 04 Dec 2026 07:41:15 +0000</pubDate>
+    </item>
     <item>
       <title>AI Agent 真的可以帮你发现并参与一些非常早期的链上机会。 今天上午，我的机会雷达发现了 @towackxyz 的 Genesis 活动，随后交给 Cur</title>
       <link>https://t.me/runesgangalpha/171</link>
@@ -156,14 +164,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;X Layer × TapeOut 开发者加速计划开了&lt;br/&gt;&lt;br/&gt;时间：10/16–12/7（UTC 12/7 23:59 截止）&lt;br/&gt;奖池：官方 100K USDT。一等奖 1 名 2 万，二等奖 5 名各 1 万，三等奖 5 名各 6 千，官方说后续还会加码。&lt;br/&gt;&lt;br/&gt;参赛要求：&lt;br/&gt;· 必须用 X Layer 上的 TapeOut 电路、合约或链上数据，或者跑在 DeWEB 上&lt;br/&gt;· 应用、游戏、工具、电路设计、围绕 PoD 机制的作品都行&lt;br/&gt;· 要讲清目标用户、收入模式、用户为什么愿意付费&lt;br/&gt;· 电路类交处理器地址和电路 ID，网站/工具类交访问链接&lt;br/&gt;· 已有项目可以参赛，但活动期间要有实质性新开发&lt;br/&gt;· 附 3 分钟以内的 Demo 视频，用 Google 表单提交&lt;br/&gt;&lt;br/&gt;评分看：用户价值和商业潜力、创新、对 TapeOut 生态能力的使用（DeWEB、Fab X、TapeCode 等）、完成度。&lt;br/&gt;&lt;br/&gt;顺便看了下原材料：BSC 上 TapeOut 的 NAND 最低挂单约是铸造价的 110 倍，LATCH 约 200 倍；X Layer 上 Fab X 这一期 NAND 开挖 4 天，成交价约是铸造价的 27 倍。&lt;br/&gt;&lt;br/&gt;报名页：&lt;a href="https://web3.okx.com/zh-hans/xlayer/build-x-series" rel="noopener" target="_blank"&gt;https://web3.okx.com/zh-hans/xlayer/build-x-series&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/runesgangalpha/153</guid>
       <pubDate>Fri, 16 Oct 2026 06:10:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>DarkHorse Genesis 进度复盘 官方发了第一篇钱包开发日志：原生 RGB 钱包在内测，闪电网络在 Signet 测试网上跑，为以后的 USDT 充</title>
-      <link>https://t.me/runesgangalpha/152</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DarkHorse Genesis 进度复盘&lt;br/&gt;&lt;br/&gt;官方发了第一篇钱包开发日志：原生 RGB 钱包在内测，闪电网络在 Signet 测试网上跑，为以后的 USDT 充提做准备，主网和 USDT 充提都还没上。&lt;br/&gt;&lt;br/&gt;我的马蹄铁回到榜单第 19（约 4.7 万），拆开看：&lt;br/&gt;· 邀请返佣约 70%（直推完成任务 +200、二级 +50，被邀请人挖矿再分你 10% / 5%）&lt;br/&gt;· 自己挖矿不到一成，虽然算力排第 3&lt;br/&gt;· 骑士、合伙人等奖励约两成多&lt;br/&gt;&lt;br/&gt;怎么参加：&lt;br/&gt;1. 用 X 登录，做完骑士任务拿 1,000 马蹄铁&lt;br/&gt;2. 绑有铭文、符文或 BTC 记录的老钱包（卖掉的也算），最多 5 个地址&lt;br/&gt;3. 每 72 个区块一个周期，没领的部分周期结束作废，要按时领&lt;br/&gt;4. 活动结束按马蹄铁快照发空投和 UDA，现在还不是钱&lt;br/&gt;&lt;br/&gt;入口：&lt;a href="https://genesis.dhorse.fun/share?r=3K8D5C" rel="noopener" target="_blank"&gt;https://genesis.dhorse.fun/share?r=3K8D5C&lt;/a&gt;&lt;br/&gt;官方钱包日志：&lt;a href="https://x.com/RGBHorse/status/2110010465468444731" rel="noopener" target="_blank"&gt;https://x.com/RGBHorse/status/2110010465468444731&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DarkHorse Genesis 进度复盘&lt;br/&gt;&lt;br/&gt;官方发了第一篇钱包开发日志：原生 RGB 钱包在内测，闪电网络在 Signet 测试网上跑，为以后的 USDT 充提做准备，主网和 USDT 充提都还没上。&lt;br/&gt;&lt;br/&gt;我的马蹄铁回到榜单第 19（约 4.7 万），拆开看：&lt;br/&gt;· 邀请返佣约 70%（直推完成任务 +200、二级 +50，被邀请人挖矿再分你 10% / 5%）&lt;br/&gt;· 自己挖矿不到一成，虽然算力排第 3&lt;br/&gt;· 骑士、合伙人等奖励约两成多&lt;br/&gt;&lt;br/&gt;怎么参加：&lt;br/&gt;1. 用 X 登录，做完骑士任务拿 1,000 马蹄铁&lt;br/&gt;2. 绑有铭文、符文或 BTC 记录的老钱包（卖掉的也算），最多 5 个地址&lt;br/&gt;3. 每 72 个区块一个周期，没领的部分周期结束作废，要按时领&lt;br/&gt;4. 活动结束按马蹄铁快照发空投和 UDA，现在还不是钱&lt;br/&gt;&lt;br/&gt;入口：&lt;a href="https://genesis.dhorse.fun/share?r=3K8D5C" rel="noopener" target="_blank"&gt;https://genesis.dhorse.fun/share?r=3K8D5C&lt;/a&gt;&lt;br/&gt;官方钱包日志：&lt;a href="https://x.com/RGBHorse/status/2110010465468444731" rel="noopener" target="_blank"&gt;https://x.com/RGBHorse/status/2110010465468444731&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/runesgangalpha/152</guid>
-      <pubDate>Wed, 14 Oct 2026 01:40:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
