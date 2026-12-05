@@ -6,7 +6,15 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 03:44:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:20:30 +0000</lastBuildDate>
+    <item>
+      <title>ALink 的 App Store 版已经没了，换成官网分发的 ALink Apps+，反而更猛。核心还是 iPhone 本地跑 APK，不用越狱、不用云手机，</title>
+      <link>https://t.me/piracy6/37005</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;ALink 的 App Store 版已经没了，换成官网分发的 ALink Apps+，反而更猛。核心还是 iPhone 本地跑 APK，不用越狱、不用云手机，断网也能用。&lt;br/&gt;&lt;br/&gt;新版自带 Linux 终端，能即时编译的设备会先翻成本机代码，比商店版更快。&lt;br/&gt;&lt;br/&gt;有 TrollStore 的直接装；普通设备侧载加 Apple ID 签名。紫色图标，能和旧版同机。Linux 免费，安卓上线初期限时免费领授权。&lt;br/&gt;&lt;br/&gt;官网还没放包，先蹲住；免签侧载有有效期，用能自动续签的工具。&lt;br/&gt;&lt;br/&gt;&lt;a href="https://alinkgram.com/apps/plus/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Home&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;ALink 的 App Store 版已经没了，换成官网分发的 ALink Apps+，反而更猛。核心还是 iPhone 本地跑 APK，不用越狱、不用云手机，断网也能用。&lt;br/&gt;&lt;br/&gt;新版自带 Linux 终端，能即时编译的设备会先翻成本机代码，比商店版更快。&lt;br/&gt;&lt;br/&gt;有 TrollStore 的直接装；普通设备侧载加 Apple ID 签名。紫色图标，能和旧版同机。Linux 免费，安卓上线初期限时免费领授权。&lt;br/&gt;&lt;br/&gt;官网还没放包，先蹲住；免签侧载有有效期，用能自动续签的工具。&lt;br/&gt;&lt;br/&gt;&lt;a href="https://alinkgram.com/apps/plus/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Home&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37005</guid>
+      <pubDate>Sat, 05 Dec 2026 21:20:30 +0000</pubDate>
+    </item>
     <item>
       <title>一台 20 世纪 20 年代的 Fotoplayer 电影配乐机——由一人操控钢琴、管风琴、鼓以及所有无声电影的音效。</title>
       <link>https://t.me/piracy6/37004</link>
