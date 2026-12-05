@@ -6,7 +6,15 @@
     <description>Posts from t.me/web3hiring</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 09:20:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:44:21 +0000</lastBuildDate>
+    <item>
+      <title>Turn your CV into a Website and see matching jobs: cvin.bio</title>
+      <link>https://t.me/web3hiring/16702</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Turn your CV into a Website and see matching jobs: &lt;a href="https://cvin.bio/tg" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;cvin.bio&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Turn your CV into a Website and see matching jobs: &lt;a href="https://cvin.bio/tg" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;cvin.bio&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/web3hiring/16702</guid>
+      <pubDate>Sat, 05 Dec 2026 10:44:21 +0000</pubDate>
+    </item>
     <item>
       <title>Health recommendations compiled from all the podcast transcripts of Huberman, At</title>
       <link>https://t.me/web3hiring/16701</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;AI Jobs: &lt;a href="https://t.me/globalAIjobs" rel="noopener" target="_blank"&gt;https://t.me/globalAIjobs&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/web3hiring/16680</guid>
       <pubDate>Wed, 25 Nov 2026 22:28:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>- Stripe is hiring Engineering Manager, Terminal Enterprise Features - HIFI is h</title>
-      <link>https://t.me/web3hiring/16679</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;- Stripe is hiring &lt;a href="https://hashtagweb3.com/eng363?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Engineering Manager, Terminal Enterprise Features&lt;/a&gt;&lt;br/&gt;- HIFI is hiring &lt;a href="https://hashtagweb3.com/sec207?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Security Software Engineer&lt;/a&gt;&lt;br/&gt;- CoinsPaid is hiring &lt;a href="https://hashtagweb3.com/an143?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Business System Analyst&lt;/a&gt;&lt;br/&gt;- Figure is hiring &lt;a href="https://hashtagweb3.com/wr14?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Underwriter&lt;/a&gt;&lt;br/&gt;- Sapiom is hiring &lt;a href="https://hashtagweb3.com/eng853?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Engineering Manager&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;- Stripe is hiring &lt;a href="https://hashtagweb3.com/eng363?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Engineering Manager, Terminal Enterprise Features&lt;/a&gt;&lt;br/&gt;- HIFI is hiring &lt;a href="https://hashtagweb3.com/sec207?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Security Software Engineer&lt;/a&gt;&lt;br/&gt;- CoinsPaid is hiring &lt;a href="https://hashtagweb3.com/an143?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Business System Analyst&lt;/a&gt;&lt;br/&gt;- Figure is hiring &lt;a href="https://hashtagweb3.com/wr14?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Underwriter&lt;/a&gt;&lt;br/&gt;- Sapiom is hiring &lt;a href="https://hashtagweb3.com/eng853?utm_source=telegram&amp;amp;amp;utm_medium=social&amp;amp;amp;utm_campaign=web3hiring" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Engineering Manager&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/web3hiring/16679</guid>
-      <pubDate>Wed, 25 Nov 2026 20:36:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
