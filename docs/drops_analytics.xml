@@ -6,7 +6,15 @@
     <description>Posts from t.me/drops_analytics</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 23:53:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:16:04 +0000</lastBuildDate>
+    <item>
+      <title>Top Price movements: Last 5 minutes: 🚀 BTC $43672.38 =&gt; $44743.09 +2.45%</title>
+      <link>https://t.me/drops_analytics/8540</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Top Price movements:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Last 5 minutes:&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9A80.png')"&gt;&lt;b&gt;🚀&lt;/b&gt;&lt;/i&gt; &lt;a href="https://dropstab.com/coins/bitcoin" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;BTC&lt;/a&gt; $43672.38 =&amp;gt; $44743.09 &lt;b&gt;+2.45%&lt;/b&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Top Price movements:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Last 5 minutes:&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9A80.png')"&gt;&lt;b&gt;🚀&lt;/b&gt;&lt;/i&gt; &lt;a href="https://dropstab.com/coins/bitcoin" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;BTC&lt;/a&gt; $43672.38 =&amp;gt; $44743.09 &lt;b&gt;+2.45%&lt;/b&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/drops_analytics/8540</guid>
+      <pubDate>Sat, 05 Dec 2026 02:16:04 +0000</pubDate>
+    </item>
     <item>
       <title>Photo post</title>
       <link>https://t.me/drops_analytics/8539</link>
@@ -160,14 +168,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Top Price movements:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;Last 5 minutes:&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9A80.png')"&gt;&lt;b&gt;🚀&lt;/b&gt;&lt;/i&gt; &lt;a href="https://dropstab.com/coins/bitcoin" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;BTC&lt;/a&gt; $51616.02 =&amp;gt; $52697.30 &lt;b&gt;+2.09%&lt;/b&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/drops_analytics/8521</guid>
       <pubDate>Thu, 03 Dec 2026 13:51:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Photo post</title>
-      <link>https://t.me/drops_analytics/8520</link>
-      <description>&lt;p&gt;&lt;img src="https://cdn4.telesco.pe/file/SGgbjsh_Q28b-XTPp57MMVok0lWNE7qo2hfZ0qiz04jkol8AZQDNaiaNu3HdMLW1tcITuBlv48FpC2Unvku8ad1eC6YXzvbq_Zz6OLscXkNm8Fss39MS3IXO3NMbMksjp2M1aRJBnTvRXCr4_DgE-X_cN1I5BahQ0M6WrPdzjAWLOXWjHCmZuriEYGJsFe4euew2Utrgdeql5CfS5_XsKYJRhdgK6dLgw6EL76OOC-nsy4R_sZby-ETrdCBky5cbG2N4wGbydM8hBOVh_DLUcdJduhn2dxEDB1rg8Buu1hHJ8vWgHVzuoW707MJYo4DvrWlpGHJ0rx8g3q3xkv--8A.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;&lt;img src="https://cdn4.telesco.pe/file/SGgbjsh_Q28b-XTPp57MMVok0lWNE7qo2hfZ0qiz04jkol8AZQDNaiaNu3HdMLW1tcITuBlv48FpC2Unvku8ad1eC6YXzvbq_Zz6OLscXkNm8Fss39MS3IXO3NMbMksjp2M1aRJBnTvRXCr4_DgE-X_cN1I5BahQ0M6WrPdzjAWLOXWjHCmZuriEYGJsFe4euew2Utrgdeql5CfS5_XsKYJRhdgK6dLgw6EL76OOC-nsy4R_sZby-ETrdCBky5cbG2N4wGbydM8hBOVh_DLUcdJduhn2dxEDB1rg8Buu1hHJ8vWgHVzuoW707MJYo4DvrWlpGHJ0rx8g3q3xkv--8A.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/drops_analytics/8520</guid>
-      <pubDate>Thu, 03 Dec 2026 12:21:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

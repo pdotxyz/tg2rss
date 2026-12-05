@@ -6,7 +6,15 @@
     <description>Posts from t.me/usinterview</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 00:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:00:06 +0000</lastBuildDate>
+    <item>
+      <title>Augment Code SDE 高频系统编程两题思路复盘 + 并入 Harness 背景与避坑指南 https://www.1point3acres.com/</title>
+      <link>https://t.me/usinterview/30788</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Augment Code SDE 高频系统编程两题思路复盘 + 并入 Harness 背景与避坑指南&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199480-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199480-1-1.html&lt;/a&gt; &lt;a href="?q=%23augmentcode"&gt;#augmentcode&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Augment Code SDE 高频系统编程两题思路复盘 + 并入 Harness 背景与避坑指南&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199480-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199480-1-1.html&lt;/a&gt; &lt;a href="?q=%23augmentcode"&gt;#augmentcode&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/usinterview/30788</guid>
+      <pubDate>Sat, 05 Dec 2026 02:00:06 +0000</pubDate>
+    </item>
     <item>
       <title>Pendo  Sr. Software Engineer https://www.1point3acres.com/bbs/thread-1199469-1-1</title>
       <link>https://t.me/usinterview/30787</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Waymo MLE 店面挂经，NumPy 手写 softmax、multihead attention 和 CNN&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199331-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199331-1-1.html&lt;/a&gt; &lt;a href="?q=%23waymo"&gt;#waymo&lt;/a&gt; MachineLearningEng@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/usinterview/30769</guid>
       <pubDate>Fri, 04 Dec 2026 02:30:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Figma SDE 高频 Coding 四题思路总结 + 最新 Q3 2026 财报重点与面试参考 https://www.1point3acres.com/b</title>
-      <link>https://t.me/usinterview/30768</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Figma SDE 高频 Coding 四题思路总结 + 最新 Q3 2026 财报重点与面试参考&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199322-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199322-1-1.html&lt;/a&gt; &lt;a href="?q=%23figma"&gt;#figma&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Figma SDE 高频 Coding 四题思路总结 + 最新 Q3 2026 财报重点与面试参考&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1199322-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1199322-1-1.html&lt;/a&gt; &lt;a href="?q=%23figma"&gt;#figma&lt;/a&gt; 码农类General@全职 Onsite  在职跳槽&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/usinterview/30768</guid>
-      <pubDate>Fri, 04 Dec 2026 01:00:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
