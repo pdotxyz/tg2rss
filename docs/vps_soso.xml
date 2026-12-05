@@ -6,7 +6,15 @@
     <description>Posts from t.me/vps_soso</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 04:57:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:05:43 +0000</lastBuildDate>
+    <item>
+      <title>计划维护：洛杉矶路由器400G升级 提示信息 · 已计划 · 2026-12-05 00:00 UTC 计划维护：洛杉矶400G升级计划 阶段1: 预计在未来7</title>
+      <link>https://t.me/vps_soso/751</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;计划维护：洛杉矶路由器400G升级&lt;/b&gt;&lt;br/&gt;&lt;i&gt;提示信息 · 已计划 · 2026-12-05 00:00 UTC&lt;/i&gt;&lt;br/&gt;&lt;br/&gt;计划维护：洛杉矶400G升级计划&lt;br/&gt;&lt;br/&gt;阶段1: 预计在未来7天内执行。&lt;br/&gt;&lt;br/&gt;CoreSite 400G升级。部分Peer连接将中断至多60分钟。&lt;br/&gt;&lt;br/&gt;阶段2: 预计在本月内完成。&lt;br/&gt;&lt;br/&gt;Digital Realty 400G升级。部分Peer连接将中断至多60分钟，服务将下线至多45分钟。&lt;br/&gt;&lt;br/&gt;DMIT将对位于洛杉矶的两台路由器执行硬件升级并安装400G板卡。由于Juniper MX SCB不支持热插拔（在线替换），本次维护需停机执行。&lt;br/&gt;&lt;br/&gt;DMIT NOC将在本次维护期间尽可能减小影响。&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;计划维护：洛杉矶路由器400G升级&lt;/b&gt;&lt;br/&gt;&lt;i&gt;提示信息 · 已计划 · 2026-12-05 00:00 UTC&lt;/i&gt;&lt;br/&gt;&lt;br/&gt;计划维护：洛杉矶400G升级计划&lt;br/&gt;&lt;br/&gt;阶段1: 预计在未来7天内执行。&lt;br/&gt;&lt;br/&gt;CoreSite 400G升级。部分Peer连接将中断至多60分钟。&lt;br/&gt;&lt;br/&gt;阶段2: 预计在本月内完成。&lt;br/&gt;&lt;br/&gt;Digital Realty 400G升级。部分Peer连接将中断至多60分钟，服务将下线至多45分钟。&lt;br/&gt;&lt;br/&gt;DMIT将对位于洛杉矶的两台路由器执行硬件升级并安装400G板卡。由于Juniper MX SCB不支持热插拔（在线替换），本次维护需停机执行。&lt;br/&gt;&lt;br/&gt;DMIT NOC将在本次维护期间尽可能减小影响。&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/vps_soso/751</guid>
+      <pubDate>Sat, 05 Dec 2026 17:05:43 +0000</pubDate>
+    </item>
     <item>
       <title>❌ 【家宽】以下产品已售罄： 产品: zorocloud 区域: 日本 备注: 日本GLBB家宽| 总部位于日本冲绳的老牌本土互联网服务商 线路: 家宽住宅BG</title>
       <link>https://t.me/vps_soso/750</link>
@@ -164,14 +172,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;dmit 要涨？？？？&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/vps_soso/728</guid>
       <pubDate>Sat, 28 Nov 2026 04:27:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>要调整了，情况真的是随时变</title>
-      <link>https://t.me/vps_soso/727</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;要调整了，情况真的是随时变&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;要调整了，情况真的是随时变&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/vps_soso/727</guid>
-      <pubDate>Sat, 28 Nov 2026 04:27:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
