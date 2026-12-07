@@ -6,7 +6,17 @@
     <description>Posts from t.me/vps_soso</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 17:05:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:04:47 +0000</lastBuildDate>
+    <item>
+      <title>网站首页已增加显示安全设定信息。</title>
+      <link>https://t.me/vps_soso/752</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;网站首页已增加显示安全设定信息。&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/B3BE5P8IES6mCENvYlQPoIRSFZvRDRXwmgudSjECKZbD6cbtFBbmRpA7WsbyG7bHZFvpyF5zN-jK9ISKULWwptzB1JCryqoSQIAtN4ruD7osWEiR1acZn_Vv7z5f4oJZMeOFzWKWV1d077Q0Gs7weqblTfV3zAFarRX1nj1qKba8Lzl7yc_kN1TyYwyGXJsvkbPaKMIRvePXbqDmpMfausNDIVqx7ybiZf7p3x9epgtqkZykPiTXF5WagosbG6qt66_XEs7CnUBPJE1iRaEYksTw9U6pDGUAU_IigjwNWqzXI2O92uy0SWdEfZfRXYNsqDqqzBaG-srFTLu1uOMG6w.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;网站首页已增加显示安全设定信息。&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/B3BE5P8IES6mCENvYlQPoIRSFZvRDRXwmgudSjECKZbD6cbtFBbmRpA7WsbyG7bHZFvpyF5zN-jK9ISKULWwptzB1JCryqoSQIAtN4ruD7osWEiR1acZn_Vv7z5f4oJZMeOFzWKWV1d077Q0Gs7weqblTfV3zAFarRX1nj1qKba8Lzl7yc_kN1TyYwyGXJsvkbPaKMIRvePXbqDmpMfausNDIVqx7ybiZf7p3x9epgtqkZykPiTXF5WagosbG6qt66_XEs7CnUBPJE1iRaEYksTw9U6pDGUAU_IigjwNWqzXI2O92uy0SWdEfZfRXYNsqDqqzBaG-srFTLu1uOMG6w.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/vps_soso/752</guid>
+      <pubDate>Mon, 07 Dec 2026 10:04:47 +0000</pubDate>
+    </item>
     <item>
       <title>计划维护：洛杉矶路由器400G升级 提示信息 · 已计划 · 2026-12-05 00:00 UTC 计划维护：洛杉矶400G升级计划 阶段1: 预计在未来7</title>
       <link>https://t.me/vps_soso/751</link>
@@ -164,14 +174,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Dmit 10.9 刀月付没续费的，抓紧续费了，可能就此绝版。官方目前在释放涨价的信息。&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/vps_soso/729</guid>
       <pubDate>Sat, 28 Nov 2026 04:33:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>dmit 要涨？？？？</title>
-      <link>https://t.me/vps_soso/728</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;dmit 要涨？？？？&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;dmit 要涨？？？？&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/vps_soso/728</guid>
-      <pubDate>Sat, 28 Nov 2026 04:27:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
