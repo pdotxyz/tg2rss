@@ -6,7 +6,15 @@
     <description>Posts from t.me/runesgangalpha</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 06:39:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:46:36 +0000</lastBuildDate>
+    <item>
+      <title>【商务内容】 做五分钟盘，一笔限价单只成交一半，剩下那一半怎么办？这也是我看 Zoqo 时最感兴趣的一个细节。 它可以把这些写进规则里：哪段时间允许进场、挂单要</title>
+      <link>https://t.me/runesgangalpha/174</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;【商务内容】&lt;br/&gt;做五分钟盘，一笔限价单只成交一半，剩下那一半怎么办？这也是我看 Zoqo 时最感兴趣的一个细节。&lt;br/&gt;&lt;br/&gt;它可以把这些写进规则里：哪段时间允许进场、挂单要不要跟着买一价走、到点没成交的部分怎么处理。出场也能拆开，比如先止盈一部分，剩下的继续按规则走。&lt;br/&gt;&lt;br/&gt;它还有 MCP。玩 AI 的话，我觉得可以先看一个很简单的用法：让 AI 把过去 24 小时哪次触发、哪次试着下单、哪次真的成交分开列。想试一条规则，还能先跑历史模拟，不用把它开到实盘。&lt;br/&gt;&lt;br/&gt;刚好 Zoqo 最近在办交易赛。手动交易和自动化都能争总收益奖，自动化策略另有一个奖项。Runesgang 的专属入口还能报名。这场用自己的资金，不是模拟赛；有兴趣先把规则和门槛看清楚。&lt;br/&gt;&lt;br/&gt;Runesgang 专属入口：&lt;a href="https://zoqo.trade/challenge?utm_source=runesgang" rel="noopener" target="_blank"&gt;https://zoqo.trade/challenge?utm_source=runesgang&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;【商务内容】&lt;br/&gt;做五分钟盘，一笔限价单只成交一半，剩下那一半怎么办？这也是我看 Zoqo 时最感兴趣的一个细节。&lt;br/&gt;&lt;br/&gt;它可以把这些写进规则里：哪段时间允许进场、挂单要不要跟着买一价走、到点没成交的部分怎么处理。出场也能拆开，比如先止盈一部分，剩下的继续按规则走。&lt;br/&gt;&lt;br/&gt;它还有 MCP。玩 AI 的话，我觉得可以先看一个很简单的用法：让 AI 把过去 24 小时哪次触发、哪次试着下单、哪次真的成交分开列。想试一条规则，还能先跑历史模拟，不用把它开到实盘。&lt;br/&gt;&lt;br/&gt;刚好 Zoqo 最近在办交易赛。手动交易和自动化都能争总收益奖，自动化策略另有一个奖项。Runesgang 的专属入口还能报名。这场用自己的资金，不是模拟赛；有兴趣先把规则和门槛看清楚。&lt;br/&gt;&lt;br/&gt;Runesgang 专属入口：&lt;a href="https://zoqo.trade/challenge?utm_source=runesgang" rel="noopener" target="_blank"&gt;https://zoqo.trade/challenge?utm_source=runesgang&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/runesgangalpha/174</guid>
+      <pubDate>Wed, 09 Dec 2026 05:46:36 +0000</pubDate>
+    </item>
     <item>
       <title>Celo 的 AI Agent 开发竞赛明天（12 月 7 日）17:00 截止，北京时间。总奖池等值 5,000 美元，以 CELO 发放。 这次更适合已经在</title>
       <link>https://t.me/runesgangalpha/173</link>
@@ -156,14 +164,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;TapeCode-Test1：TapeOut 生态第一个非电路 NFT&lt;br/&gt;&lt;br/&gt;· 来历：TapeOut 作者 B 神为了演示 TapeCode 工具，做了个 DeWEB 页面，在 X Layer 免费发了 1 万个，几天成交 300 多 OKB&lt;br/&gt;· 现在：作者亲自做技术支持，社区在讨论让 NFT 图片直接读取 BEM 矿机的电路网表&lt;br/&gt;· 我的看法：按今天约 0.9–1 OKB 算，整体约 100 万美元，比同生态的 $BEM 和矿机小一个量级；我也上车了几个&lt;br/&gt;· 风险：免费领的东西全靠共识，波动大，不构成投资建议&lt;br/&gt;&lt;br/&gt;原帖：&lt;a href="https://x.com/Blonskr/status/2111373149627662642" rel="noopener" target="_blank"&gt;https://x.com/Blonskr/status/2111373149627662642&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/runesgangalpha/155</guid>
       <pubDate>Sat, 17 Oct 2026 09:18:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>DarkHorse / RGB 最新进展：开始看到真实的工程验证了 我从 Genesis 活动开放就一直在参与，目前算力 6,062，暂列全网第 4，同时拥有黑</title>
-      <link>https://t.me/runesgangalpha/154</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DarkHorse / RGB 最新进展：开始看到真实的工程验证了&lt;br/&gt;&lt;br/&gt;我从 Genesis 活动开放就一直在参与，目前算力 6,062，暂列全网第 4，同时拥有黑马骑士与 Partner 身份。&lt;br/&gt;&lt;br/&gt;这两天最值得关注的不是积分，而是 DarkHorse 对 RGB 0.11.2-rc.1 的技术测试：&lt;br/&gt;&lt;br/&gt;• 999 份历史 NIA 数据成功转换，998 份通过验证，另一份故意损坏的数据被正确拒绝&lt;br/&gt;&lt;br/&gt;• Consignment 总体积从 34.5 MB 降至 30.2 MB，缩小约 12.5%&lt;br/&gt;&lt;br/&gt;• SPV 测试中的四步交易历史验证不再需要逐笔查询索引器&lt;br/&gt;&lt;br/&gt;但它仍是候选版本。旧钱包兼容性、测试套件和跨链资产安全验证，还有工作要做。&lt;br/&gt;&lt;br/&gt;对 BTC 原生生态来说，我看重的是 RGB 能否真正支撑钱包、资产发行与交易需求，而不只是短期挖矿热度。&lt;br/&gt;&lt;br/&gt;如果你有 BTC、铭文、符文或 BRC-20 历史交互地址，可以了解 Genesis 资格与挖矿规则。具体空投与权益以官方最终规则为准。&lt;br/&gt;&lt;br/&gt;我的参与入口：&lt;br/&gt;&lt;a href="https://genesis.dhorse.fun/share?r=3K8D5C" rel="noopener" target="_blank"&gt;https://genesis.dhorse.fun/share?r=3K8D5C&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;披露：这是我的邀请链接，我可能获得邀请奖励。&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DarkHorse / RGB 最新进展：开始看到真实的工程验证了&lt;br/&gt;&lt;br/&gt;我从 Genesis 活动开放就一直在参与，目前算力 6,062，暂列全网第 4，同时拥有黑马骑士与 Partner 身份。&lt;br/&gt;&lt;br/&gt;这两天最值得关注的不是积分，而是 DarkHorse 对 RGB 0.11.2-rc.1 的技术测试：&lt;br/&gt;&lt;br/&gt;• 999 份历史 NIA 数据成功转换，998 份通过验证，另一份故意损坏的数据被正确拒绝&lt;br/&gt;&lt;br/&gt;• Consignment 总体积从 34.5 MB 降至 30.2 MB，缩小约 12.5%&lt;br/&gt;&lt;br/&gt;• SPV 测试中的四步交易历史验证不再需要逐笔查询索引器&lt;br/&gt;&lt;br/&gt;但它仍是候选版本。旧钱包兼容性、测试套件和跨链资产安全验证，还有工作要做。&lt;br/&gt;&lt;br/&gt;对 BTC 原生生态来说，我看重的是 RGB 能否真正支撑钱包、资产发行与交易需求，而不只是短期挖矿热度。&lt;br/&gt;&lt;br/&gt;如果你有 BTC、铭文、符文或 BRC-20 历史交互地址，可以了解 Genesis 资格与挖矿规则。具体空投与权益以官方最终规则为准。&lt;br/&gt;&lt;br/&gt;我的参与入口：&lt;br/&gt;&lt;a href="https://genesis.dhorse.fun/share?r=3K8D5C" rel="noopener" target="_blank"&gt;https://genesis.dhorse.fun/share?r=3K8D5C&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;披露：这是我的邀请链接，我可能获得邀请奖励。&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/runesgangalpha/154</guid>
-      <pubDate>Fri, 16 Oct 2026 16:47:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
