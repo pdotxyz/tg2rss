@@ -6,7 +6,15 @@
     <description>Posts from t.me/theblockbeats</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 09:37:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:01:02 +0000</lastBuildDate>
+    <item>
+      <title>神鱼：借助AI代理「救援」31个Ledger高风险地址，1.07枚BTC待原主认领 BlockBeats 消息，12 月 12 日，Cobo 联合创始人神鱼发文</title>
+      <link>https://t.me/theblockbeats/211101</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;神鱼：借助AI代理「救援」31个Ledger高风险地址，1.07枚BTC待原主认领&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 12 日，Cobo 联合创始人神鱼发文表示，其 AI Agent 昨晚进行了一次社会实验，提前模拟后量子时代可能面临的资产安全问题，探索在旧地址私钥安全性受到威胁时，如何实现自动化抢先救援、去中心化失主确权及资产安全归还。此前其认为这些问题距离现实仍较遥远，但在实际跑通整套流程后，对未来又充满了希望。&lt;br/&gt;&lt;br/&gt;Ledger Taproot 私钥暴露事件中使用旧版本 Ledger Bitcoin App（低于 2.6.0）且存在弱 nonce 问题的地址被标记为高风险。神鱼借助 AI Agent 通过对相关地址进行资产救援，将资金转移至托管地址，并已向 31 个资金被转移至以下地址的原地址发送链上通知。目前，该地址已累计收到约 1.0707 BTC，价值约 5.09 万美元，相关资金尚未动用，等待原持有人认领。&lt;br/&gt;&lt;br/&gt;神鱼表示，原持有人可通过 Unlost .money 项目官方邮箱联系团队，完成身份验证后申请领回资产，不会要求用户提供助记词或私钥。此次实验旨在探索后量子时代的自动化资产救援与失主确权机制。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/382509?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/382509&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;神鱼：借助AI代理「救援」31个Ledger高风险地址，1.07枚BTC待原主认领&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 12 日，Cobo 联合创始人神鱼发文表示，其 AI Agent 昨晚进行了一次社会实验，提前模拟后量子时代可能面临的资产安全问题，探索在旧地址私钥安全性受到威胁时，如何实现自动化抢先救援、去中心化失主确权及资产安全归还。此前其认为这些问题距离现实仍较遥远，但在实际跑通整套流程后，对未来又充满了希望。&lt;br/&gt;&lt;br/&gt;Ledger Taproot 私钥暴露事件中使用旧版本 Ledger Bitcoin App（低于 2.6.0）且存在弱 nonce 问题的地址被标记为高风险。神鱼借助 AI Agent 通过对相关地址进行资产救援，将资金转移至托管地址，并已向 31 个资金被转移至以下地址的原地址发送链上通知。目前，该地址已累计收到约 1.0707 BTC，价值约 5.09 万美元，相关资金尚未动用，等待原持有人认领。&lt;br/&gt;&lt;br/&gt;神鱼表示，原持有人可通过 Unlost .money 项目官方邮箱联系团队，完成身份验证后申请领回资产，不会要求用户提供助记词或私钥。此次实验旨在探索后量子时代的自动化资产救援与失主确权机制。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/382509?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/382509&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/theblockbeats/211101</guid>
+      <pubDate>Sat, 12 Dec 2026 10:01:02 +0000</pubDate>
+    </item>
     <item>
       <title>「量子之父」潘建伟：2035年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系 BlockBeats 消息，12 月 12 日，据《上海证券报》报道，中国科学</title>
       <link>https://t.me/theblockbeats/211100</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;X Layer测试网实现全网首个可自主验证的抗量子签名&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 12 日，据官方消息，X Layer 联合多家生态合作伙伴，在测试网上实现可自主验证的抗量子（Post-Quantum）交易签名，并同步开放用户体验页面与开发者工具，推动后量子安全从行业讨论进入链上实践。&lt;br/&gt;&lt;br/&gt;本阶段，X Layer 在预编译合约层原生集成 ML-DSA-65 与 SLH-DSA 两种 NIST 标准化后量子签名算法的验证能力，并开放 PQ SDK，支持开发者生成与验证后量子签名。同时，面向普通用户的抗量子签名验证页面已上线，支持创建抗量子测试钱包、自动领取测试币并发起签名转账，用户可通过区块浏览器自主核验交易。&lt;br/&gt;&lt;br/&gt;根据官方规划，X Layer 后续将分阶段推进现有账户向后量子账户无感升级、OKX Wallet 对后量子密钥的原生支持，以及生态 DApp 兼容，逐步构建覆盖公链、钱包与链上应用的后量子安全体系。&lt;br/&gt;&lt;br/&gt;据悉，OKX 此前已参与包括 Solana 生态在内的多项行业后量子安全倡议，此次签名验证能力在测试网落地，是 OKX 生态在这一方向上的首项实践。X Layer 表示，量子计算对现有加密体系的威胁并非迫在眉睫，但安全基础设施需要提前建设与验证。本次功能仅在测试网开放，主网用户与资产不受影响，用户无需对现有钱包或资产进行任何操作。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/382491?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/382491&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/theblockbeats/211082</guid>
       <pubDate>Sat, 12 Dec 2026 03:38:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔍 链上侦探 |  Purpose Investments近1小时从Gemini接收价值329万美元的BTC和ETH BlockBeats 消息，12 月 12</title>
-      <link>https://t.me/theblockbeats/211081</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F948D.png')"&gt;&lt;b&gt;🔍&lt;/b&gt;&lt;/i&gt;  链上侦探 |  Purpose Investments近1小时从Gemini接收价值329万美元的BTC和ETH&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 12 日，据 Onchain Lens 监测，过去 1 小时内，加拿大资产管理公司 Purpose Investments 从 Gemini 接收 66.15 枚 BTC（约 314 万美元）和 103.3 枚 ETH（约 15.03 万美元），合计价值约 329 万美元。相关接收地址分别为：3FupZp77ySr7jwoLYEJ9mwzJpvoNBXsBnE 和 0x4399F61795d3e50096E236A6D31ab24470c99fd5。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/382490?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/382490&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F948D.png')"&gt;&lt;b&gt;🔍&lt;/b&gt;&lt;/i&gt;  链上侦探 |  Purpose Investments近1小时从Gemini接收价值329万美元的BTC和ETH&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 12 日，据 Onchain Lens 监测，过去 1 小时内，加拿大资产管理公司 Purpose Investments 从 Gemini 接收 66.15 枚 BTC（约 314 万美元）和 103.3 枚 ETH（约 15.03 万美元），合计价值约 329 万美元。相关接收地址分别为：3FupZp77ySr7jwoLYEJ9mwzJpvoNBXsBnE 和 0x4399F61795d3e50096E236A6D31ab24470c99fd5。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/382490?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/382490&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/theblockbeats/211081</guid>
-      <pubDate>Sat, 12 Dec 2026 03:33:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
