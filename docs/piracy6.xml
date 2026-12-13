@@ -6,7 +6,23 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 02:40:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:48:24 +0000</lastBuildDate>
+    <item>
+      <title>BreachForums，这个用于交易被盗数据的黑客论坛，遭到了竞争对手的黑客攻击并被泄露。 711,462 个电子邮件地址被泄露，包括用户名、密码哈希、帖子及</title>
+      <link>https://t.me/piracy6/37052</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;BreachForums，这个用于交易被盗数据的黑客论坛，遭到了竞争对手的黑客攻击并被泄露。&lt;br/&gt;&lt;br/&gt;711,462 个电子邮件地址被泄露，包括用户名、密码哈希、帖子及会员的私人消息。&lt;br/&gt;&lt;br/&gt;管理员 diencracked 于 11 月 29 日宣布将针对竞争论坛，并点名了这个论坛。&lt;br/&gt;&lt;br/&gt;竞争论坛 Breached 的管理员表示这是对一个 "克隆" 的报复。&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;BreachForums，这个用于交易被盗数据的黑客论坛，遭到了竞争对手的黑客攻击并被泄露。&lt;br/&gt;&lt;br/&gt;711,462 个电子邮件地址被泄露，包括用户名、密码哈希、帖子及会员的私人消息。&lt;br/&gt;&lt;br/&gt;管理员 diencracked 于 11 月 29 日宣布将针对竞争论坛，并点名了这个论坛。&lt;br/&gt;&lt;br/&gt;竞争论坛 Breached 的管理员表示这是对一个 "克隆" 的报复。&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37052</guid>
+      <pubDate>Sun, 13 Dec 2026 05:48:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chrome 中出现了一个伪造的“Cloud”扩展程序，会篡改银行转账信息并隐藏收据。 总部位于米兰的反欺诈公司 Cleafy 正在监控一个名为 WalletL</title>
+      <link>https://t.me/piracy6/37051</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Chrome 中出现了一个伪造的“Cloud”扩展程序，会篡改银行转账信息并隐藏收据。&lt;br/&gt;&lt;br/&gt;总部位于米兰的反欺诈公司 Cleafy 正在监控一个名为 WalletLink 的工具包。一个基于 Windows 的木马程序会安装一个扩展程序，该程序会显示在用户已安装的扩展程序列表中，名称为“Cloud”加上一串随机字符。&lt;br/&gt;&lt;br/&gt;Chrome 网上应用店中没有这个扩展程序的版本。相反，木马会修改 Chrome 企业政策下的一系列键值，让浏览器将其视为管理员安装的扩展程序。&lt;br/&gt;&lt;br/&gt;当受害者发起银行转账时，该扩展程序会在确认的那一刻将收款人替换为攻击者控制的账户，随后再篡改相关页面，让这笔付款看起来仍像是受害者原本打算汇出的款项。如果受害者尝试下载收据，点击操作会被取消，屏幕上则会显示一条错误消息。&lt;br/&gt;&lt;br/&gt;该工具包的其他组件会在真实页面上覆盖伪造页面，以窃取一次性验证码，还会篡改银行客服热线显示的电话号码。&lt;br/&gt;&lt;br/&gt;据 Cleafy 称，该攻击于 2026 年 8 月下旬开始，影响了意大利和德国的 14 款不同银行应用（面向个人和企业客户）。目前尚不清楚受害者人数和被盗资金总额。&lt;br/&gt;&lt;br/&gt;所有用户都应检查扩展程序页面：在 Chrome 中输入 chrome://extensions，或在 Edge 中输入 edge://extensions，并查找名为“Cloud”加上一串随机字符的扩展程序。&lt;br/&gt;&lt;br/&gt;Cleafy 警告称，仅删除扩展程序还不够：必须彻底清除整台设备，并使用干净的设备重置密码，因为电脑上的其他程序也可能运行系统命令。&lt;br/&gt;&lt;br/&gt;完整的检查清单和 Cleafy 发布的相关指标见这篇文章：&lt;a href="https://hol.org/blog/walletlink-chrome-extension-bank-fraud" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Chrome 中出现了一个伪造的“Cloud”扩展程序，会篡改银行转账信息并隐藏收据。&lt;br/&gt;&lt;br/&gt;总部位于米兰的反欺诈公司 Cleafy 正在监控一个名为 WalletLink 的工具包。一个基于 Windows 的木马程序会安装一个扩展程序，该程序会显示在用户已安装的扩展程序列表中，名称为“Cloud”加上一串随机字符。&lt;br/&gt;&lt;br/&gt;Chrome 网上应用店中没有这个扩展程序的版本。相反，木马会修改 Chrome 企业政策下的一系列键值，让浏览器将其视为管理员安装的扩展程序。&lt;br/&gt;&lt;br/&gt;当受害者发起银行转账时，该扩展程序会在确认的那一刻将收款人替换为攻击者控制的账户，随后再篡改相关页面，让这笔付款看起来仍像是受害者原本打算汇出的款项。如果受害者尝试下载收据，点击操作会被取消，屏幕上则会显示一条错误消息。&lt;br/&gt;&lt;br/&gt;该工具包的其他组件会在真实页面上覆盖伪造页面，以窃取一次性验证码，还会篡改银行客服热线显示的电话号码。&lt;br/&gt;&lt;br/&gt;据 Cleafy 称，该攻击于 2026 年 8 月下旬开始，影响了意大利和德国的 14 款不同银行应用（面向个人和企业客户）。目前尚不清楚受害者人数和被盗资金总额。&lt;br/&gt;&lt;br/&gt;所有用户都应检查扩展程序页面：在 Chrome 中输入 chrome://extensions，或在 Edge 中输入 edge://extensions，并查找名为“Cloud”加上一串随机字符的扩展程序。&lt;br/&gt;&lt;br/&gt;Cleafy 警告称，仅删除扩展程序还不够：必须彻底清除整台设备，并使用干净的设备重置密码，因为电脑上的其他程序也可能运行系统命令。&lt;br/&gt;&lt;br/&gt;完整的检查清单和 Cleafy 发布的相关指标见这篇文章：&lt;a href="https://hol.org/blog/walletlink-chrome-extension-bank-fraud" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37051</guid>
+      <pubDate>Sun, 13 Dec 2026 05:39:15 +0000</pubDate>
+    </item>
     <item>
       <title>2027 年排名前 20 的最佳电影网站</title>
       <link>https://t.me/piracy6/37050</link>
@@ -136,24 +152,6 @@
 &lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/aiWHXMJFQhI4glU3dwd-VJhD6jf00qaf1O9YzTFWuehTLjSdesXIyMDkVW4ielEp5d6OFXk-qGHkRD8VZwv0FPpyq7MIN47lRr0LLkiS0eYHCplzKy59t8wEgz6akXKjT5fzR5wcEbZ1PPPGnOtlnaje67ZJCUsNqswX9rPDWKA1JUkTq-z4W_blY-jCjyr_46Hpuwowg_gbbt_gF-1D6YP5WYOAABR6H1SwTEji7Nqmjab5z8Bzza0QKp4GNjmuPf8nYZttImGLd4aqFSB8svJLik0i3jnEH4EZH7Bwzz3wc9hJmR8AgDQycpUeAaERA-FYmhyIk-miGIbCWE5k-w.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/piracy6/37033</guid>
       <pubDate>Wed, 09 Dec 2026 15:27:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub需要引入“集体治理”机制来应对AI垃圾PR泛滥 | blog 源维护者woodruffw最近发文吐槽了一个让人头疼的新现象：GitHub上的低质量垃</title>
-      <link>https://t.me/piracy6/37032</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;GitHub需要引入“集体治理”机制来应对AI垃圾PR泛滥 | &lt;a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;源维护者woodruffw最近发文吐槽了一个让人头疼的新现象：GitHub上的低质量垃圾PR正在泛滥，而且和一年半前那种一眼假的广告垃圾完全不同。&lt;br/&gt;&lt;br/&gt;现在的提交表面上看并不算特别离谱，但背后的人只是把大模型当传声筒，自己根本不理解代码，相当于在维护者和AI之间做了一层毫无意义的“中间商”。&lt;br/&gt;&lt;br/&gt;面对这种无效沟通，维护者拉黑账号往往只能作用于单个仓库或自己有管理员权限的组织，换个组织对方依然能继续骚扰，维护者要么疲于奔命地手动关闭锁定，要么只能反复去打扰其他组织管理员。为此，作者建议GitHub借鉴DNS或广告屏蔽插件的思路，提供原生的“协同治理”基础设施。&lt;br/&gt;&lt;br/&gt;具体来说，就是允许开发者和组织像订阅规则列表一样，自由订阅由社区维护的共享黑名单，并一键批量应用到自己的项目里。不过作者也保持了清醒的克制，他提醒共享黑名单存在两重隐患：一是规则在执行中容易慢慢变味，从防范垃圾信息滑向单纯排挤维护者不喜欢的人；二是缺乏话语权的新人一旦被误伤，就可能彻底失去申诉和被接纳的机会。&lt;br/&gt;&lt;br/&gt;在AI时代，开源社区对新人的容忍度已经降到了冰点，如何既能联合抵御垃圾内容，又不至于给真正的初学者判了死刑，或许才是这套机制真正难拿捏的地方。&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/KM8kOJEVYqLlZI69q7eIBqZhcTTkprIVDYcWuoeuv1WKtdqzARdhmEFjfmq2AcgHy5wug7Xdc1kZ2T4gIQK-4C6mTMct-7TNb1NsVE40_SKBjfOXLkyfyBQpsVPiOrwIaALAThhEvv7w92lqDPHd8Eh153FfNI1whgpG1vo3sLX_2oOcITqxj3WmN0tp8_dilT07KsFKK_TtiBuVxO8-PNn8NztvOi-EZBLYqlHxF-LE8fLQwnwHboYYQSxgfRRzTj1lmyzCN7TkNFU-ca0J3ti81DduxAFbfMWu_rzIsynTf-sNAdbQO3fS5JWciiSYZaHqENsQoN3lzfqgZawJbg.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;GitHub需要引入“集体治理”机制来应对AI垃圾PR泛滥 | &lt;a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;源维护者woodruffw最近发文吐槽了一个让人头疼的新现象：GitHub上的低质量垃圾PR正在泛滥，而且和一年半前那种一眼假的广告垃圾完全不同。&lt;br/&gt;&lt;br/&gt;现在的提交表面上看并不算特别离谱，但背后的人只是把大模型当传声筒，自己根本不理解代码，相当于在维护者和AI之间做了一层毫无意义的“中间商”。&lt;br/&gt;&lt;br/&gt;面对这种无效沟通，维护者拉黑账号往往只能作用于单个仓库或自己有管理员权限的组织，换个组织对方依然能继续骚扰，维护者要么疲于奔命地手动关闭锁定，要么只能反复去打扰其他组织管理员。为此，作者建议GitHub借鉴DNS或广告屏蔽插件的思路，提供原生的“协同治理”基础设施。&lt;br/&gt;&lt;br/&gt;具体来说，就是允许开发者和组织像订阅规则列表一样，自由订阅由社区维护的共享黑名单，并一键批量应用到自己的项目里。不过作者也保持了清醒的克制，他提醒共享黑名单存在两重隐患：一是规则在执行中容易慢慢变味，从防范垃圾信息滑向单纯排挤维护者不喜欢的人；二是缺乏话语权的新人一旦被误伤，就可能彻底失去申诉和被接纳的机会。&lt;br/&gt;&lt;br/&gt;在AI时代，开源社区对新人的容忍度已经降到了冰点，如何既能联合抵御垃圾内容，又不至于给真正的初学者判了死刑，或许才是这套机制真正难拿捏的地方。&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/KM8kOJEVYqLlZI69q7eIBqZhcTTkprIVDYcWuoeuv1WKtdqzARdhmEFjfmq2AcgHy5wug7Xdc1kZ2T4gIQK-4C6mTMct-7TNb1NsVE40_SKBjfOXLkyfyBQpsVPiOrwIaALAThhEvv7w92lqDPHd8Eh153FfNI1whgpG1vo3sLX_2oOcITqxj3WmN0tp8_dilT07KsFKK_TtiBuVxO8-PNn8NztvOi-EZBLYqlHxF-LE8fLQwnwHboYYQSxgfRRzTj1lmyzCN7TkNFU-ca0J3ti81DduxAFbfMWu_rzIsynTf-sNAdbQO3fS5JWciiSYZaHqENsQoN3lzfqgZawJbg.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37032</guid>
-      <pubDate>Wed, 09 Dec 2026 15:17:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>音乐平台疯狂收费的代价 近期，腾讯音乐两年流失约6400万月活并被迫停止披露核心数据，成为音乐平台过度收费遭反噬的最直接代价。 把腾讯音乐两年流失6400万月活</title>
-      <link>https://t.me/piracy6/37031</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;音乐平台疯狂收费的代价&lt;br/&gt;&lt;br/&gt;近期，腾讯音乐两年流失约6400万月活并被迫停止披露核心数据，成为音乐平台过度收费遭反噬的最直接代价。&lt;br/&gt;&lt;br/&gt;把腾讯音乐两年流失6400万月活、干脆停披核心数据，简单归咎于“吃相难看遭反噬”，其实低估了这件事的残酷程度。&lt;br/&gt;&lt;br/&gt;传统音乐平台非要搞SVIP、藏匿退订入口，并不是高管突然变贪心，而是“靠曲库收会员费”的商业模型在国内撞了墙。反垄断打破独家版权后，平台手里的筹码变少了。为了给资本市场交出客单价增长的答卷，它们只能把存量付费用户往死里薅。&lt;br/&gt;&lt;br/&gt;汽水音乐能靠“看广告免费听”撕开缺口，也不只是因为便宜，而是它踩中了听歌习惯的代际转移：绝大多数人根本不需要一个庞大的曲库去主动搜索，他们要的是像刷短视频一样、零决策成本的背景音。当听歌从“找一首喜欢的歌”变成“放点好听的动静”，为完整曲库和无损音质掏钱的理由就站不住了。&lt;br/&gt;&lt;br/&gt;腾讯音乐紧急上线看广告免费听歌，与其说是向用户妥协，不如说是默认了旧故事的终结：在算法喂饭的时代，靠圈地收租已经留不住人了。&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;音乐平台疯狂收费的代价&lt;br/&gt;&lt;br/&gt;近期，腾讯音乐两年流失约6400万月活并被迫停止披露核心数据，成为音乐平台过度收费遭反噬的最直接代价。&lt;br/&gt;&lt;br/&gt;把腾讯音乐两年流失6400万月活、干脆停披核心数据，简单归咎于“吃相难看遭反噬”，其实低估了这件事的残酷程度。&lt;br/&gt;&lt;br/&gt;传统音乐平台非要搞SVIP、藏匿退订入口，并不是高管突然变贪心，而是“靠曲库收会员费”的商业模型在国内撞了墙。反垄断打破独家版权后，平台手里的筹码变少了。为了给资本市场交出客单价增长的答卷，它们只能把存量付费用户往死里薅。&lt;br/&gt;&lt;br/&gt;汽水音乐能靠“看广告免费听”撕开缺口，也不只是因为便宜，而是它踩中了听歌习惯的代际转移：绝大多数人根本不需要一个庞大的曲库去主动搜索，他们要的是像刷短视频一样、零决策成本的背景音。当听歌从“找一首喜欢的歌”变成“放点好听的动静”，为完整曲库和无损音质掏钱的理由就站不住了。&lt;br/&gt;&lt;br/&gt;腾讯音乐紧急上线看广告免费听歌，与其说是向用户妥协，不如说是默认了旧故事的终结：在算法喂饭的时代，靠圈地收租已经留不住人了。&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37031</guid>
-      <pubDate>Wed, 09 Dec 2026 15:12:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
