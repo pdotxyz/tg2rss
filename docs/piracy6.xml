@@ -6,7 +6,15 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 10:39:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:17:46 +0000</lastBuildDate>
+    <item>
+      <title>接入了推送bot，但效果好像和想象的有些出入。。。 我还是手动筛选推送吧……</title>
+      <link>https://t.me/piracy6/37122</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;接入了推送bot，但效果好像和想象的有些出入。。。&lt;br/&gt;&lt;br/&gt;我还是手动筛选推送吧……&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;接入了推送bot，但效果好像和想象的有些出入。。。&lt;br/&gt;&lt;br/&gt;我还是手动筛选推送吧……&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37122</guid>
+      <pubDate>Mon, 14 Dec 2026 14:17:46 +0000</pubDate>
+    </item>
     <item>
       <title>SOCRadar 发现了一个勒索软件团伙使用的暂存区，其中包含来自 27 个不同国家的 238 台 FortiGate 的有效管理员会话 cookie，以及 6</title>
       <link>https://t.me/piracy6/37057</link>
