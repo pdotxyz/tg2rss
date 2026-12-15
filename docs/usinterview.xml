@@ -6,7 +6,15 @@
     <description>Posts from t.me/usinterview</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 01:30:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:30:05 +0000</lastBuildDate>
+    <item>
+      <title>粉车多伦多 SWE2 新版 OA 面经 https://www.1point3acres.com/bbs/thread-1200598-1-1.html #ly</title>
+      <link>https://t.me/usinterview/30869</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;粉车多伦多 SWE2 新版 OA 面经&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200598-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200598-1-1.html&lt;/a&gt; &lt;a href="?q=%23lyft"&gt;#lyft&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;粉车多伦多 SWE2 新版 OA 面经&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200598-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200598-1-1.html&lt;/a&gt; &lt;a href="?q=%23lyft"&gt;#lyft&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/usinterview/30869</guid>
+      <pubDate>Tue, 15 Dec 2026 02:30:05 +0000</pubDate>
+    </item>
     <item>
       <title>JP Morgan Chase Software Engineer III https://www.1point3acres.com/bbs/thread-12</title>
       <link>https://t.me/usinterview/30868</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Glean电面&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200325-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200325-1-1.html&lt;/a&gt; &lt;a href="?q=%23glean"&gt;#glean&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/usinterview/30850</guid>
       <pubDate>Fri, 11 Dec 2026 22:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>嘚咔咣电面 coding + SD https://www.1point3acres.com/bbs/thread-1200321-1-1.html #deca</title>
-      <link>https://t.me/usinterview/30849</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;嘚咔咣电面 coding + SD&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200321-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200321-1-1.html&lt;/a&gt; &lt;a href="?q=%23decagon"&gt;#decagon&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;嘚咔咣电面 coding + SD&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200321-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200321-1-1.html&lt;/a&gt; &lt;a href="?q=%23decagon"&gt;#decagon&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/usinterview/30849</guid>
-      <pubDate>Fri, 11 Dec 2026 21:00:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
