@@ -6,7 +6,15 @@
     <description>Posts from t.me/usinterview</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 17:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:30:06 +0000</lastBuildDate>
+    <item>
+      <title>Google R1 New Format https://www.1point3acres.com/bbs/thread-1200664-1-1.html #g</title>
+      <link>https://t.me/usinterview/30872</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Google R1 New Format&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200664-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200664-1-1.html&lt;/a&gt; &lt;a href="?q=%23google"&gt;#google&lt;/a&gt; 码农类General@全职 视频面试  在职跳槽&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Google R1 New Format&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200664-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200664-1-1.html&lt;/a&gt; &lt;a href="?q=%23google"&gt;#google&lt;/a&gt; 码农类General@全职 视频面试  在职跳槽&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/usinterview/30872</guid>
+      <pubDate>Tue, 15 Dec 2026 18:30:06 +0000</pubDate>
+    </item>
     <item>
       <title>A家好像都没有了coding和system design了？ https://www.1point3acres.com/bbs/thread-1200657-1</title>
       <link>https://t.me/usinterview/30871</link>
@@ -157,14 +165,6 @@
       <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="http://Hive.ai/" rel="noopener" target="_blank"&gt;Hive.ai&lt;/a&gt; technical phone screen&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200342-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200342-1-1.html&lt;/a&gt; &lt;a href="?q=%23hive"&gt;#hive&lt;/a&gt;.ai 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</description>
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="http://Hive.ai/" rel="noopener" target="_blank"&gt;Hive.ai&lt;/a&gt; technical phone screen&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200342-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200342-1-1.html&lt;/a&gt; &lt;a href="?q=%23hive"&gt;#hive&lt;/a&gt;.ai 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/usinterview/30853</guid>
-      <pubDate>Sat, 12 Dec 2026 00:30:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mercor interview https://www.1point3acres.com/bbs/thread-1200345-1-1.html #merco</title>
-      <link>https://t.me/usinterview/30852</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Mercor interview&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200345-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200345-1-1.html&lt;/a&gt; &lt;a href="?q=%23mercor"&gt;#mercor&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Mercor interview&lt;br/&gt;&lt;a href="https://www.1point3acres.com/bbs/thread-1200345-1-1.html" rel="noopener" target="_blank"&gt;https://www.1point3acres.com/bbs/thread-1200345-1-1.html&lt;/a&gt; &lt;a href="?q=%23mercor"&gt;#mercor&lt;/a&gt; 码农类General@全职 技术电面  在职跳槽&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/usinterview/30852</guid>
       <pubDate>Sat, 12 Dec 2026 00:30:05 +0000</pubDate>
     </item>
   </channel>
