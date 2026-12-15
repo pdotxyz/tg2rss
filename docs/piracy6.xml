@@ -6,7 +6,19 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 06:26:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:48:27 +0000</lastBuildDate>
+    <item>
+      <title>iKernel 是一个全新的后端，它可以直接在 Android 设备上以 Linux 进程的形式运行 iOS 应用。 iKernel 运行时是基于 iDroid</title>
+      <link>https://t.me/piracy6/37124</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://github.com/akshaynexus/OneiOS/releases/latest" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;iKernel&lt;/a&gt; 是一个全新的后端，它可以直接在 Android 设备上以 Linux 进程的形式运行 iOS 应用。&lt;br/&gt;&lt;br/&gt;iKernel 运行时是基于 iDroid 的 iKernel 的 Rust 重写版本，旨在与现有硬件驱动程序兼容，从而在三星设备上提供更稳定、更快速的 iOS 系统。&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/nYswbOpwh7T1jMzBwiNXArt06zdmdDNX9PfUDne2yj_mcKV_z3yNXF3KB8UhjQgaKj75KMTnhHVTPVlCCS9TJ87NOLVrLhAAUsJ4NTMYIhiLt2NaZFdcDJxAGGbeVVx2jfUzIZcg2mT2Jm15K018tFIL8Xj3fNofpppkZ_h2VgNwgF9i_zymr-khBdsbjMx_2QPx825cK9F-yLSsbRMXAHMhQTjOxm2pS9DxyiNy_FveXj1bFdGwrAR1Geb8Nm-N37jOvXFiLbl3V8p3xIDUejKWF84nF92ndxrZnkxqab016PWTeaINPkmzwf2c9GUI30Edq27mAYz5D0dQcqyOmQ.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/D3uIQz-qhk-WHeWucJhSkWHPS00-L09SG1AntKq1gkHGNXWLGogJGuKfDjIW5pqsD0CeP7sRzO5n7lQDaBCTG9e0j1vDybs3jMZYNQhCqx9uO2GOp0nM-AX1Vegy_KskhtbB_adV6S4L91J1mbSntghDnURowRxGF0a_b9alt_iCMVn2kG6Z98RxNdMEwA8K2PXjM7LLJJVS7veG__r9l21jhInyJuQrqYq0d3ilPBgIWXbjM_SMmCZ1vdHDZD6WbqjdkQnmAouAhMyMs1NPU9yAk6dh4UngxN5xJLk-MaJ_tRGAKWFPZF5r6f8kJxbqyGLoJX2Y-mLfKGyIZCdC8g.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://github.com/akshaynexus/OneiOS/releases/latest" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;iKernel&lt;/a&gt; 是一个全新的后端，它可以直接在 Android 设备上以 Linux 进程的形式运行 iOS 应用。&lt;br/&gt;&lt;br/&gt;iKernel 运行时是基于 iDroid 的 iKernel 的 Rust 重写版本，旨在与现有硬件驱动程序兼容，从而在三星设备上提供更稳定、更快速的 iOS 系统。&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/nYswbOpwh7T1jMzBwiNXArt06zdmdDNX9PfUDne2yj_mcKV_z3yNXF3KB8UhjQgaKj75KMTnhHVTPVlCCS9TJ87NOLVrLhAAUsJ4NTMYIhiLt2NaZFdcDJxAGGbeVVx2jfUzIZcg2mT2Jm15K018tFIL8Xj3fNofpppkZ_h2VgNwgF9i_zymr-khBdsbjMx_2QPx825cK9F-yLSsbRMXAHMhQTjOxm2pS9DxyiNy_FveXj1bFdGwrAR1Geb8Nm-N37jOvXFiLbl3V8p3xIDUejKWF84nF92ndxrZnkxqab016PWTeaINPkmzwf2c9GUI30Edq27mAYz5D0dQcqyOmQ.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/D3uIQz-qhk-WHeWucJhSkWHPS00-L09SG1AntKq1gkHGNXWLGogJGuKfDjIW5pqsD0CeP7sRzO5n7lQDaBCTG9e0j1vDybs3jMZYNQhCqx9uO2GOp0nM-AX1Vegy_KskhtbB_adV6S4L91J1mbSntghDnURowRxGF0a_b9alt_iCMVn2kG6Z98RxNdMEwA8K2PXjM7LLJJVS7veG__r9l21jhInyJuQrqYq0d3ilPBgIWXbjM_SMmCZ1vdHDZD6WbqjdkQnmAouAhMyMs1NPU9yAk6dh4UngxN5xJLk-MaJ_tRGAKWFPZF5r6f8kJxbqyGLoJX2Y-mLfKGyIZCdC8g.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37124</guid>
+      <pubDate>Tue, 15 Dec 2026 07:48:27 +0000</pubDate>
+    </item>
     <item>
       <title>pwnsh，这是一个已越狱/已破解的 iOS 终端，可以访问沙箱之外的文件系统。它集成了已发布的沙箱逃逸工具（worse_query、bad_query），无需</title>
       <link>https://t.me/piracy6/37123</link>
