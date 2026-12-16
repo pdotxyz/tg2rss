@@ -6,7 +6,25 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 13:36:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:38:17 +0000</lastBuildDate>
+    <item>
+      <title>Go官方定调AI代码贡献：代码生成已廉价，开发者必须为每一行改动担责 | blog Go官方博客发布长文，披露大模型普及后开源社区面临的评审危机：近三个月Go项</title>
+      <link>https://t.me/piracy6/37146</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Go官方定调AI代码贡献：代码生成已廉价，开发者必须为每一行改动担责 | &lt;a href="https://go.dev/blog/llm-era" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Go官方博客发布长文，披露大模型普及后开源社区面临的评审危机：近三个月Go项目总变更列表同比翻倍，零历史合入记录的“随手贡献”激增三倍，但合入率却腰斩至30%，大量未经审阅的AI生成代码正耗尽维护者精力。&lt;br/&gt;&lt;br/&gt;为此Go团队正式立下规矩，允许借助AI辅助开发，但所有风险与责任归于人类作者：提交前必须完成自我审查并确保符合项目规范，能清晰解释每一行代码的修改逻辑；Bug修复需明确实际影响范围，避免修复无意义的假想问题；变更说明顶部需附带简洁摘要且建议手写，因为若连人话摘要都写不通顺，往往说明作者并未真正吃透改动。对不达标或反复违规的提交，维护者将直接关闭甚至封禁账号，官方后续还将引入AGENTS.md向大模型传递项目规范。&lt;br/&gt;&lt;br/&gt;这其实是整个开源界正在经历的阵痛——过去写代码成本高于审代码，贡献者天然会惜羽爱名，如今AI把“写”的门槛降到了零，把理解与排雷的成本全甩给了下游维护者，如果不靠强约束重建责任边界，基础设施级开源项目的长期可维护性很快就会被垃圾代码吞噬。&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/BiRP28F6Ouu-CD9cPJp-mQ9Hv-r7andQXzxnLtdhKf6OqbTyOdlF5GsMy08JMOk5MzAGK8DTF0-mBGCC0zF4BScZ9KTiTcOR0WGmwXKjBE2_tKv7LVV-et6FqPYh-lWCRHE5p6Sp4VEy-mQVtw47IZdHB0QWRi4wY6z-OaFUeKYhKUUmQFuXXY5G8TDspcCCgQmXtIVvJG09_20T16jBbI1WTWdAjwLIdBIyMNDIu6i1sMuydaLYUqYW9dhvT03yS-2VUI01t-OFtTl20a61tTauF4uNPgesGNfzC_6G2ZvGh4EJwFZf17e8VDZ7OjtsUqHSwGsDwxOgvG-eFpSCUw.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Go官方定调AI代码贡献：代码生成已廉价，开发者必须为每一行改动担责 | &lt;a href="https://go.dev/blog/llm-era" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Go官方博客发布长文，披露大模型普及后开源社区面临的评审危机：近三个月Go项目总变更列表同比翻倍，零历史合入记录的“随手贡献”激增三倍，但合入率却腰斩至30%，大量未经审阅的AI生成代码正耗尽维护者精力。&lt;br/&gt;&lt;br/&gt;为此Go团队正式立下规矩，允许借助AI辅助开发，但所有风险与责任归于人类作者：提交前必须完成自我审查并确保符合项目规范，能清晰解释每一行代码的修改逻辑；Bug修复需明确实际影响范围，避免修复无意义的假想问题；变更说明顶部需附带简洁摘要且建议手写，因为若连人话摘要都写不通顺，往往说明作者并未真正吃透改动。对不达标或反复违规的提交，维护者将直接关闭甚至封禁账号，官方后续还将引入AGENTS.md向大模型传递项目规范。&lt;br/&gt;&lt;br/&gt;这其实是整个开源界正在经历的阵痛——过去写代码成本高于审代码，贡献者天然会惜羽爱名，如今AI把“写”的门槛降到了零，把理解与排雷的成本全甩给了下游维护者，如果不靠强约束重建责任边界，基础设施级开源项目的长期可维护性很快就会被垃圾代码吞噬。&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/BiRP28F6Ouu-CD9cPJp-mQ9Hv-r7andQXzxnLtdhKf6OqbTyOdlF5GsMy08JMOk5MzAGK8DTF0-mBGCC0zF4BScZ9KTiTcOR0WGmwXKjBE2_tKv7LVV-et6FqPYh-lWCRHE5p6Sp4VEy-mQVtw47IZdHB0QWRi4wY6z-OaFUeKYhKUUmQFuXXY5G8TDspcCCgQmXtIVvJG09_20T16jBbI1WTWdAjwLIdBIyMNDIu6i1sMuydaLYUqYW9dhvT03yS-2VUI01t-OFtTl20a61tTauF4uNPgesGNfzC_6G2ZvGh4EJwFZf17e8VDZ7OjtsUqHSwGsDwxOgvG-eFpSCUw.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37146</guid>
+      <pubDate>Wed, 16 Dec 2026 14:38:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>都在写工具，却没人用同事写的：Vibe Coding 时代的内部工具困局 | 帖子 Hacker News 上有个颇具共鸣的讨论，题主观察到团队里大家频繁用 A</title>
+      <link>https://t.me/piracy6/37145</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;都在写工具，却没人用同事写的：Vibe Coding 时代的内部工具困局 | &lt;a href="https://news.ycombinator.com/item?id=50908326" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;帖子&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Hacker News 上有个颇具共鸣的讨论，题主观察到团队里大家频繁用 AI 写（Vibe Coding）各种自动化小工具，一个团队甚至攒出十几个功能相似的轮子，但演示完后几乎没人去用别人的成品。&lt;br/&gt;&lt;br/&gt;高赞回复点破了背后的账本：面向多人通用的工具需要考虑交互、文档、异常处理和后期维护，开发成本往往是自用工具的三倍以上。当用大模型花二十分钟就能“捏”出一个完全贴合自己习惯的脚本时，去适应别人工具里的怪癖、配置环境变量或等原作者修 Bug，认知负担反而高于自己重造一个。于是内部软件正变成类似白板笔记的“一次性消耗品”，甚至出现直接把同事代码拿来让 AI 重写一版的新协作方式。&lt;br/&gt;&lt;br/&gt;不过开发者们也指出了隐忧：虽然前端和编排层完全可以千人千面，但各搞一套会导致统计口径分裂，各电脑里未经审计的依赖库也在扩大安全攻击面，底层数据和核心 API 依然需要统一收口。&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;都在写工具，却没人用同事写的：Vibe Coding 时代的内部工具困局 | &lt;a href="https://news.ycombinator.com/item?id=50908326" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;帖子&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Hacker News 上有个颇具共鸣的讨论，题主观察到团队里大家频繁用 AI 写（Vibe Coding）各种自动化小工具，一个团队甚至攒出十几个功能相似的轮子，但演示完后几乎没人去用别人的成品。&lt;br/&gt;&lt;br/&gt;高赞回复点破了背后的账本：面向多人通用的工具需要考虑交互、文档、异常处理和后期维护，开发成本往往是自用工具的三倍以上。当用大模型花二十分钟就能“捏”出一个完全贴合自己习惯的脚本时，去适应别人工具里的怪癖、配置环境变量或等原作者修 Bug，认知负担反而高于自己重造一个。于是内部软件正变成类似白板笔记的“一次性消耗品”，甚至出现直接把同事代码拿来让 AI 重写一版的新协作方式。&lt;br/&gt;&lt;br/&gt;不过开发者们也指出了隐忧：虽然前端和编排层完全可以千人千面，但各搞一套会导致统计口径分裂，各电脑里未经审计的依赖库也在扩大安全攻击面，底层数据和核心 API 依然需要统一收口。&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37145</guid>
+      <pubDate>Wed, 16 Dec 2026 14:32:03 +0000</pubDate>
+    </item>
     <item>
       <title>用 Claude Code 造应用，卡点往往不在模型能力而在验证闭环 | 推文 名开发者 Addy Osmani 分享了用 Claude Code 独立构建 3</title>
       <link>https://t.me/piracy6/37144</link>
@@ -122,26 +140,6 @@
 &lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/T20_-FyxQLrG3VBglNLYmrSlqc0sPU09Y8edWcHK46bsJgdwRgrWns1K-R8bmlVpfcX4h19ym0F-599aJhmwxjEZ1rQm0bJ4k4-mAkLXlX1z3JJaB9C8HpKY_nRMJ0VQ2m-OGPPdhXJf6Rt1PPYnUDC_-zarCIbYLZZ6Tl6imq-Kpno7pyK1SaZ8PfoSW2_DmQv4pDOVuvkvj6NOyu-EIUwNT58qAvG7t73gm_W1ZHZqQiKgaWUIQ5Q_fSwx8LL7XVI_53sg9lZ0lNt6BQSp1SvFmaCD-oqTWCWQKniqvjyG5Xr4wxeGb4BIT5QfFgAdTCT9uWq4hIYvdGTeZYcHTA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/piracy6/37127</guid>
       <pubDate>Tue, 15 Dec 2026 10:38:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Astro Labs 背后的独立开发者Repulsive_Shake417在圣诞前送了10 个应用程序共计 2w 次免费 Pro 解锁——每个应用程序 2k 次</title>
-      <link>https://t.me/piracy6/37126</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Astro Labs 背后的独立开发者Repulsive_Shake417在圣诞前送了10 个应用程序共计 2w 次免费 Pro 解锁——每个应用程序 2k 次兑换。&lt;br/&gt;&lt;br/&gt;所有优惠码将于 2027 年 3 月 31 日到期，或在全部兑换完毕时失效。&lt;br/&gt;&lt;br/&gt;地址：&lt;a href="https://t.me/unnamechat/1460/1865" rel="noopener" target="_blank"&gt;https://t.me/unnamechat/1460/1865&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;应用名是超链接，点击即可兑换。不起作用就手动输入code&lt;br/&gt;&lt;br/&gt;这些程序大多是和苹果系统相关&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;Astro Labs 背后的独立开发者Repulsive_Shake417在圣诞前送了10 个应用程序共计 2w 次免费 Pro 解锁——每个应用程序 2k 次兑换。&lt;br/&gt;&lt;br/&gt;所有优惠码将于 2027 年 3 月 31 日到期，或在全部兑换完毕时失效。&lt;br/&gt;&lt;br/&gt;地址：&lt;a href="https://t.me/unnamechat/1460/1865" rel="noopener" target="_blank"&gt;https://t.me/unnamechat/1460/1865&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;应用名是超链接，点击即可兑换。不起作用就手动输入code&lt;br/&gt;&lt;br/&gt;这些程序大多是和苹果系统相关&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37126</guid>
-      <pubDate>Tue, 15 Dec 2026 08:31:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>iKernel 是一个全新的后端，它可以直接在 Android 设备上以 Linux 进程的形式运行 iOS 应用。 iKernel 运行时是基于 iDroid</title>
-      <link>https://t.me/piracy6/37124</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://github.com/akshaynexus/OneiOS/releases/latest" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;iKernel&lt;/a&gt; 是一个全新的后端，它可以直接在 Android 设备上以 Linux 进程的形式运行 iOS 应用。&lt;br/&gt;&lt;br/&gt;iKernel 运行时是基于 iDroid 的 iKernel 的 Rust 重写版本，旨在与现有硬件驱动程序兼容，从而在三星设备上提供更稳定、更快速的 iOS 系统。&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/uPN_a-sx7oX8SbKYAmDn5VQTSfgZXxscuiXphbI7cEv2Sa6g8iSjfb2HdhJFqD4aAnI9DwBBZJGNCl0KIW2jsI6BEYJlLV-bNFP4mbbG6rTQ8ZhXwTbYac_AVopgMc7O1MObLuCRKKkUzFQ34wXutJfqrcInEgT1T1QlPw9TPHVsFoRVbjOEU7PQNvO8rJ1conh5XxeWb1l-C0a_QLmT9Y-M3xHeV9JaWZA57VNXtjuUEOQMGHF8nfnGS1lOYvjZuHnsIAdqRYp3AH6LJskKFUm9Gixm2h1qy1BNrke3jqcC3OfMrZZr49UQIxyxncjdOEb6J6bqBlrlKrZSMSZLRA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/vrls0WQANLqAPLjHEq9nbGAwslkrZUFOFnXrBEvOH63sonG1XU6BjHEvXbihTq76sriskIIp6kSFbhzvjaw6qt_VAG2PZ8Mcc_BgQQ_i8uO9TWvN2-blbuGbqfNn1lTASGtWYAJDQ8H0vRBOSoSKVzy9Hzu5AaAaKbApe99cz4USlG77OFjny2JY9JOiT2gL9knIbFufKMRptgpwNUXBpKns6bIdGgbsczneczxyt6XZYBaOQr-gJgebh0-I_kYlLNWRzr2_JOPp2aCgoS_lcGJoDytHKkwY733ZEmvMwP48Klcoqsvwk2ezLEb4EQmIRP5azycWz3rIiAnmgq_sxA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://github.com/akshaynexus/OneiOS/releases/latest" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;iKernel&lt;/a&gt; 是一个全新的后端，它可以直接在 Android 设备上以 Linux 进程的形式运行 iOS 应用。&lt;br/&gt;&lt;br/&gt;iKernel 运行时是基于 iDroid 的 iKernel 的 Rust 重写版本，旨在与现有硬件驱动程序兼容，从而在三星设备上提供更稳定、更快速的 iOS 系统。&lt;/div&gt;&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/uPN_a-sx7oX8SbKYAmDn5VQTSfgZXxscuiXphbI7cEv2Sa6g8iSjfb2HdhJFqD4aAnI9DwBBZJGNCl0KIW2jsI6BEYJlLV-bNFP4mbbG6rTQ8ZhXwTbYac_AVopgMc7O1MObLuCRKKkUzFQ34wXutJfqrcInEgT1T1QlPw9TPHVsFoRVbjOEU7PQNvO8rJ1conh5XxeWb1l-C0a_QLmT9Y-M3xHeV9JaWZA57VNXtjuUEOQMGHF8nfnGS1lOYvjZuHnsIAdqRYp3AH6LJskKFUm9Gixm2h1qy1BNrke3jqcC3OfMrZZr49UQIxyxncjdOEb6J6bqBlrlKrZSMSZLRA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/vrls0WQANLqAPLjHEq9nbGAwslkrZUFOFnXrBEvOH63sonG1XU6BjHEvXbihTq76sriskIIp6kSFbhzvjaw6qt_VAG2PZ8Mcc_BgQQ_i8uO9TWvN2-blbuGbqfNn1lTASGtWYAJDQ8H0vRBOSoSKVzy9Hzu5AaAaKbApe99cz4USlG77OFjny2JY9JOiT2gL9knIbFufKMRptgpwNUXBpKns6bIdGgbsczneczxyt6XZYBaOQr-gJgebh0-I_kYlLNWRzr2_JOPp2aCgoS_lcGJoDytHKkwY733ZEmvMwP48Klcoqsvwk2ezLEb4EQmIRP5azycWz3rIiAnmgq_sxA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37124</guid>
-      <pubDate>Tue, 15 Dec 2026 07:48:27 +0000</pubDate>
     </item>
   </channel>
 </rss>
