@@ -6,7 +6,19 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 11:39:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:48:59 +0000</lastBuildDate>
+    <item>
+      <title>FreePEP 是一款专为 人民教育出版社中小学电子教材平台 开发的自动化教材解析、批量抓取与高清 PDF 合成工具。 提供WebUI 界面与交互式命令行，内置</title>
+      <link>https://t.me/piracy6/37141</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://github.com/siknet/FreePEP" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;FreePEP&lt;/a&gt; 是一款专为&lt;a href="https://jc.pep.com.cn/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;人民教育出版社中小学电子教材平台&lt;/a&gt;开发的自动化教材解析、批量抓取与高清 PDF 合成工具。&lt;br/&gt;&lt;br/&gt;提供WebUI 界面与交互式命令行，内置全量 780+ 本教材目录（数据截止到2026年08月31日）自动解密引擎与阿里云 WAF 滑块验证码自动破解机制，支持一键下载指定学段、学科、年级的全套教材并自动生成高清 PDF 文件。&lt;br/&gt;&lt;br/&gt; 核心特性&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8EAF.png')"&gt;&lt;b&gt;🎯&lt;/b&gt;&lt;/i&gt; 双操作模式：&lt;br/&gt;现代化 WebUI 界面：全响应式布局，还原官网层级筛选体验，支持复选框一键批量下载、实时进度条展示与本地保存目录快捷打开。&lt;br/&gt;交互式 CLI 终端：支持数字菜单导航选择与命令行参数直达（脚本集成与服务器环境友好）。&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F93A6.png')"&gt;&lt;b&gt;📦&lt;/b&gt;&lt;/i&gt; 高清单页下载与 PDF 合成：自动探测各教材实际总页数，批量下载高分辨率原始 JPG，并通过 Pillow 库自动合成为标准 PDF 文件&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/WiYS6LUiuoIilKXJM9K1upf5_NvGGAqz6aShDzeCVpGc6hxIWo2qqF_WG3reqnpszSxrOZm8pR3RmcqYyxcHxDOzRZGXA6awtNfuqL-W5hk8ZnI7wfnByLqWHnMY6p7VFRrcQtBlUwBm8LdPNt9R9KSr56aF3ytvWNHFeSpHZpYSceH1t85Q3XGgIOmfYcpJSXbBnkkbvvRHS6HxMgptctBgVIQf6yMK1VE16ut30upzzc6XxnYWAf5bcMIMgRb532Z6Iid7EYrM9wp000_9TPWpLIq6LxZZ6m-N0oCy_7tinW2pzQYdK5P8Y-eWrXnUN8qnbHSocN77OBbb3itCTQ.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/Lyo3WEN5AtqAEfKDvdKBVG5iUsGdW3ojacDXcgnz2ca5OxehYcPGp0qUcZzyn_rJFjFexTLCcbM-zp86aRkedKFgpAT2SvkzFZl04E2E_b8GeF3PpGDIvFdUaHp7dOeTVdHw-Lm6WQM4-B7VuXii5FklIVt0RaguEPbu8SD_xOgmuUy-lOf5M_iptaeoLsZvGx2aa8yA-m2YlhUBKkQDGEIBEWAMJatngxG55Tkjl_7BusBGE3EG1WQMimd2CcmsJcADJGA8AU-tnCZgnw4ZufDrl1qq5y3rkU7_mVsnREyyJXCHP8OGeWw45I6R8_i3VM9fpSyRcIqSaASseA06Yw.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://github.com/siknet/FreePEP" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;FreePEP&lt;/a&gt; 是一款专为&lt;a href="https://jc.pep.com.cn/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;人民教育出版社中小学电子教材平台&lt;/a&gt;开发的自动化教材解析、批量抓取与高清 PDF 合成工具。&lt;br/&gt;&lt;br/&gt;提供WebUI 界面与交互式命令行，内置全量 780+ 本教材目录（数据截止到2026年08月31日）自动解密引擎与阿里云 WAF 滑块验证码自动破解机制，支持一键下载指定学段、学科、年级的全套教材并自动生成高清 PDF 文件。&lt;br/&gt;&lt;br/&gt; 核心特性&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8EAF.png')"&gt;&lt;b&gt;🎯&lt;/b&gt;&lt;/i&gt; 双操作模式：&lt;br/&gt;现代化 WebUI 界面：全响应式布局，还原官网层级筛选体验，支持复选框一键批量下载、实时进度条展示与本地保存目录快捷打开。&lt;br/&gt;交互式 CLI 终端：支持数字菜单导航选择与命令行参数直达（脚本集成与服务器环境友好）。&lt;br/&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F93A6.png')"&gt;&lt;b&gt;📦&lt;/b&gt;&lt;/i&gt; 高清单页下载与 PDF 合成：自动探测各教材实际总页数，批量下载高分辨率原始 JPG，并通过 Pillow 库自动合成为标准 PDF 文件&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/WiYS6LUiuoIilKXJM9K1upf5_NvGGAqz6aShDzeCVpGc6hxIWo2qqF_WG3reqnpszSxrOZm8pR3RmcqYyxcHxDOzRZGXA6awtNfuqL-W5hk8ZnI7wfnByLqWHnMY6p7VFRrcQtBlUwBm8LdPNt9R9KSr56aF3ytvWNHFeSpHZpYSceH1t85Q3XGgIOmfYcpJSXbBnkkbvvRHS6HxMgptctBgVIQf6yMK1VE16ut30upzzc6XxnYWAf5bcMIMgRb532Z6Iid7EYrM9wp000_9TPWpLIq6LxZZ6m-N0oCy_7tinW2pzQYdK5P8Y-eWrXnUN8qnbHSocN77OBbb3itCTQ.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/Lyo3WEN5AtqAEfKDvdKBVG5iUsGdW3ojacDXcgnz2ca5OxehYcPGp0qUcZzyn_rJFjFexTLCcbM-zp86aRkedKFgpAT2SvkzFZl04E2E_b8GeF3PpGDIvFdUaHp7dOeTVdHw-Lm6WQM4-B7VuXii5FklIVt0RaguEPbu8SD_xOgmuUy-lOf5M_iptaeoLsZvGx2aa8yA-m2YlhUBKkQDGEIBEWAMJatngxG55Tkjl_7BusBGE3EG1WQMimd2CcmsJcADJGA8AU-tnCZgnw4ZufDrl1qq5y3rkU7_mVsnREyyJXCHP8OGeWw45I6R8_i3VM9fpSyRcIqSaASseA06Yw.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37141</guid>
+      <pubDate>Wed, 16 Dec 2026 12:48:59 +0000</pubDate>
+    </item>
     <item>
       <title>Tele2Drive：把 Telegram 变成 Windows 虚拟硬盘（1PB）| github | youtube Tele2Drive 将 Telegr</title>
       <link>https://t.me/piracy6/37138</link>
@@ -120,24 +132,6 @@
 &lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/CD9AYPv84eauKpeNwC_rP8uKgOmwd_nNZn0Gv_D6G4D12CUhHXY00_giuLRQPRr80bChv-r7Z-bpgcLuGZQhVt7j3_6GhhLEHMTtbNvT9PcSYIMD4LFZpqAnIbS_3btfVmZHwdxWtYPCW-CmHx3ONixK1VfvmcJCxcgzN_LNy9Jt5GvRNuQA5AC7NXaN9wWtglJQ6CDJsXWAYWDfuMq_6L5h3lCw4DZq0VWJ8h5acqbtRjOacnX_dKfVyhSIIAx9gXMBOQjKmsALEqZ2rm0ZrEp1gJjHth_VQcCTBqnqZcEpB9mKiO9LB0K9lejX1QV6d995zuy9vgbUbqJJHm0rPA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/piracy6/37123</guid>
       <pubDate>Tue, 15 Dec 2026 06:26:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>接入了推送bot，但效果好像和想象的有些出入。。。 我还是手动筛选推送吧……</title>
-      <link>https://t.me/piracy6/37122</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;接入了推送bot，但效果好像和想象的有些出入。。。&lt;br/&gt;&lt;br/&gt;我还是手动筛选推送吧……&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;接入了推送bot，但效果好像和想象的有些出入。。。&lt;br/&gt;&lt;br/&gt;我还是手动筛选推送吧……&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37122</guid>
-      <pubDate>Mon, 14 Dec 2026 14:17:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>SOCRadar 发现了一个勒索软件团伙使用的暂存区，其中包含来自 27 个不同国家的 238 台 FortiGate 的有效管理员会话 cookie，以及 6</title>
-      <link>https://t.me/piracy6/37057</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;SOCRadar 发现了一个勒索软件团伙使用的暂存区，其中包含来自 27 个不同国家的 238 台 FortiGate 的有效管理员会话 cookie，以及 60 个设备配置文件。| &lt;a href="https://hol.org/blog/fortigate-forticloud-sync-backdoor" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;更令人担忧的是，其中 18 个漏洞都启用了名为“自动同步”的自动化功能。该功能每 24 小时创建一个名为 forticloud-sync 的超级管理员用户。任何删除或更改该用户密码的操作都会导致该用户被重新创建。SOCRadar 验证了 9 起入侵事件，其中 6 起入侵了防火墙后的网络。&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/HjevaqXOvJlLlviCw_2SQ_sJ7SdTTC3R1t3IpnYUfary3wwPoZ9drkO1HJ1-l0_0chS3lThAfvmB0HqScECpV5jo5jUB9vSHHfNf3v8egmnz4JbVy-qyCuDozdRTmvsqK21sKXJ1xpWmULf1epjrIgfYN-HfbvwlKJb5TkN1_gOdOdzqawsVfwSJuMEzt55OKyTWT2pwelXoMIBWzCWiy-gFghmqNoz_pDfItI3rxmkZ0vDsH6Khzmy6fVCK4tbda5ozlzosDEHV8O97b1A54ORGTDyIBdhexYvtqSZMwwR5F37HOxq_6g4OnZ_6FzZ53g5wEThAvE5hSyxdUy0yCQ.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;SOCRadar 发现了一个勒索软件团伙使用的暂存区，其中包含来自 27 个不同国家的 238 台 FortiGate 的有效管理员会话 cookie，以及 60 个设备配置文件。| &lt;a href="https://hol.org/blog/fortigate-forticloud-sync-backdoor" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;更令人担忧的是，其中 18 个漏洞都启用了名为“自动同步”的自动化功能。该功能每 24 小时创建一个名为 forticloud-sync 的超级管理员用户。任何删除或更改该用户密码的操作都会导致该用户被重新创建。SOCRadar 验证了 9 起入侵事件，其中 6 起入侵了防火墙后的网络。&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/HjevaqXOvJlLlviCw_2SQ_sJ7SdTTC3R1t3IpnYUfary3wwPoZ9drkO1HJ1-l0_0chS3lThAfvmB0HqScECpV5jo5jUB9vSHHfNf3v8egmnz4JbVy-qyCuDozdRTmvsqK21sKXJ1xpWmULf1epjrIgfYN-HfbvwlKJb5TkN1_gOdOdzqawsVfwSJuMEzt55OKyTWT2pwelXoMIBWzCWiy-gFghmqNoz_pDfItI3rxmkZ0vDsH6Khzmy6fVCK4tbda5ozlzosDEHV8O97b1A54ORGTDyIBdhexYvtqSZMwwR5F37HOxq_6g4OnZ_6FzZ53g5wEThAvE5hSyxdUy0yCQ.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37057</guid>
-      <pubDate>Mon, 14 Dec 2026 10:39:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
