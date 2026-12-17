@@ -42,3 +42,4 @@ ooapps
 vps_soso
 netjobsincrypto
 icodrops
+HyperInsight
