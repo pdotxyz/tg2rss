@@ -6,7 +6,15 @@
     <description>Posts from t.me/theblockbeats</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 06:39:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:58:02 +0000</lastBuildDate>
+    <item>
+      <title>紧跟OpenAI Skydive，齐俊元Today AI开启Mac语音控屏免费内测 BlockBeats 消息，12 月 19 日，OpenAI 推出实时桌面操</title>
+      <link>https://t.me/theblockbeats/212294</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;紧跟OpenAI Skydive，齐俊元Today AI开启Mac语音控屏免费内测&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 19 日，OpenAI 推出实时桌面操控功能 Skydive 刚过去 4 天，前豆包桌面端负责人齐俊元创办的 Today AI 就端出了同类产品。这款 Mac 语音控屏工具叫 Today HandsFree，现已开启免费内测。&lt;br/&gt;&lt;br/&gt;打开后它就缩在 Mac 屏幕顶部，一直盯着画面听你说话，能跨软件替你干活。它不开口跟人对聊，所有回复都用安静的文字气泡弹在屏幕上方。&lt;br/&gt;&lt;br/&gt;官方放出的演示里，对着电脑哼两句旋律，它不用搜歌词就能认出歌名，直接切去 YouTube 播放。鼠标在满屏动物插画里圈出目标提问，它看懂所指位置后马上文字作答。&lt;br/&gt;&lt;br/&gt;随口念叨明天的安排，它会理出一张待办卡片钉在桌面，再按指令切到 Slack 发出去。让它画自画像时，一开始只画了个卡通机器人，叫它打开摄像头看清长相后，它就在画板上照着重画了一张。&lt;br/&gt;&lt;br/&gt;驱动它的是 Today AI 自研的 36B 模型 Today Tango。团队把盯屏幕和干重活拆开了，前台每 400 毫秒扫一眼画面和声音，判断当下该闭嘴、插话还是派活。真正跨软件执行的活异步扔给后台 Agent 去跑，前台不用干等，继续听你说话。&lt;br/&gt;&lt;br/&gt;产品目前只支持 Mac，需去官网填表排队等批次发码。内测免费，但单枚邀请码激活后只能用 7 天，且仅限开放地区使用。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/383731?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/383731&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;紧跟OpenAI Skydive，齐俊元Today AI开启Mac语音控屏免费内测&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 19 日，OpenAI 推出实时桌面操控功能 Skydive 刚过去 4 天，前豆包桌面端负责人齐俊元创办的 Today AI 就端出了同类产品。这款 Mac 语音控屏工具叫 Today HandsFree，现已开启免费内测。&lt;br/&gt;&lt;br/&gt;打开后它就缩在 Mac 屏幕顶部，一直盯着画面听你说话，能跨软件替你干活。它不开口跟人对聊，所有回复都用安静的文字气泡弹在屏幕上方。&lt;br/&gt;&lt;br/&gt;官方放出的演示里，对着电脑哼两句旋律，它不用搜歌词就能认出歌名，直接切去 YouTube 播放。鼠标在满屏动物插画里圈出目标提问，它看懂所指位置后马上文字作答。&lt;br/&gt;&lt;br/&gt;随口念叨明天的安排，它会理出一张待办卡片钉在桌面，再按指令切到 Slack 发出去。让它画自画像时，一开始只画了个卡通机器人，叫它打开摄像头看清长相后，它就在画板上照着重画了一张。&lt;br/&gt;&lt;br/&gt;驱动它的是 Today AI 自研的 36B 模型 Today Tango。团队把盯屏幕和干重活拆开了，前台每 400 毫秒扫一眼画面和声音，判断当下该闭嘴、插话还是派活。真正跨软件执行的活异步扔给后台 Agent 去跑，前台不用干等，继续听你说话。&lt;br/&gt;&lt;br/&gt;产品目前只支持 Mac，需去官网填表排队等批次发码。内测免费，但单枚邀请码激活后只能用 7 天，且仅限开放地区使用。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/383731?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/383731&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/theblockbeats/212294</guid>
+      <pubDate>Sat, 19 Dec 2026 06:58:02 +0000</pubDate>
+    </item>
     <item>
       <title>🔍 链上侦探 |  某巨鲸近3日从CEX累计提取95,733枚HYPE，价值约620万美元 BlockBeats 消息，12 月 19 日，据 Onchain </title>
       <link>https://t.me/theblockbeats/212293</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;微信疑似连夜升级马赛克算法，GPT-6.3Astra已无法破解打码内容&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://t.me/OneMillion_AI" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;动察 Beating&lt;/a&gt; AI 快讯，据 APPSO 测试，GPT-6.3 Astra 已无法有效识别微信移动端和桌面端的马赛克截图内容。测试发现，微信方块马赛克在对同一段文字进行多次打码后，每次生成的像素效果均有所不同，疑似通过引入随机抖动机制改变原有算法，降低 AI 还原打码内容的成功率。&lt;br/&gt;&lt;br/&gt;APPSO 推测，微信可能从周五晚间开始静默推送相关更新。目前，iOS、Android 及鸿蒙客户端均在更新，其中 iOS 版本似乎已完成升级，Android 和鸿蒙仍在逐步推送。&lt;br/&gt;&lt;br/&gt;此前，GPT-6.3 Astra 在周五下午的测试中仍能以较高成功率识别微信马赛克内容。此次更新主要涉及「方块」马赛克，测试显示，「方块」和「油画刷」两种打码方式目前均无法被 GPT-6.3 Astra 有效识别。上述算法变化及推送情况尚未获得微信官方证实。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/383712?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/383712&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/theblockbeats/212275</guid>
       <pubDate>Sat, 19 Dec 2026 03:49:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>特朗普重申希望罢免美联储理事库克，哈塞特将提交调查报告 BlockBeats 消息，12 月 19 日，美国总统特朗普周五再次表示，希望罢免美联储理事丽莎·库克</title>
-      <link>https://t.me/theblockbeats/212274</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;特朗普重申希望罢免美联储理事库克，哈塞特将提交调查报告&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 19 日，美国总统特朗普周五再次表示，希望罢免美联储理事丽莎·库克，并称她「不称职且不诚实」。白宫经济顾问凯文·哈塞特表示，针对库克涉嫌在抵押贷款申请中作出虚假陈述的调查报告将于近期提交特朗普，由总统决定下一步行动。&lt;br/&gt;&lt;br/&gt;库克此前否认存在不当行为，称抵押贷款文件中的错误是无意造成的。她的律师认为，白宫本周举行的听证会程序不公，旨在为罢免行动寻找依据。美国最高法院今年 6 月裁定，总统不能因政策分歧罢免美联储理事，但若有充分理由且给予当事人回应机会，则存在罢免空间。此次调查及后续决定也再度引发外界对美联储独立性的关注。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/383711?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/383711&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;特朗普重申希望罢免美联储理事库克，哈塞特将提交调查报告&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 19 日，美国总统特朗普周五再次表示，希望罢免美联储理事丽莎·库克，并称她「不称职且不诚实」。白宫经济顾问凯文·哈塞特表示，针对库克涉嫌在抵押贷款申请中作出虚假陈述的调查报告将于近期提交特朗普，由总统决定下一步行动。&lt;br/&gt;&lt;br/&gt;库克此前否认存在不当行为，称抵押贷款文件中的错误是无意造成的。她的律师认为，白宫本周举行的听证会程序不公，旨在为罢免行动寻找依据。美国最高法院今年 6 月裁定，总统不能因政策分歧罢免美联储理事，但若有充分理由且给予当事人回应机会，则存在罢免空间。此次调查及后续决定也再度引发外界对美联储独立性的关注。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/383711?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/383711&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/theblockbeats/212274</guid>
-      <pubDate>Sat, 19 Dec 2026 03:47:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
