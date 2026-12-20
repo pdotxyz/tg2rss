@@ -6,7 +6,15 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 04:44:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:42:49 +0000</lastBuildDate>
+    <item>
+      <title>这个 小学学习工具箱 网站挺实用，有小孩子的可以看看</title>
+      <link>https://t.me/piracy6/37177</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;这个&lt;a href="https://t.me/unnamechat/1208/1940" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;小学学习工具箱&lt;/a&gt;网站挺实用，有小孩子的可以看看&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;这个&lt;a href="https://t.me/unnamechat/1208/1940" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;小学学习工具箱&lt;/a&gt;网站挺实用，有小孩子的可以看看&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37177</guid>
+      <pubDate>Sun, 20 Dec 2026 05:42:49 +0000</pubDate>
+    </item>
     <item>
       <title>Photo post</title>
       <link>https://t.me/piracy6/37176</link>
@@ -138,16 +146,6 @@
 &lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/fHhP_7dFLsLIZI5AFBiJTOeVPAiaN9Av39PxgRBpjFlR24H0PaqDC7pd_AxD1BNy-M5UhBRQ7-4hXBVEe-hpyUqXhnXu3DhYkdwVm06-RqufM70kdQUS956y6F3tj1WapqSRWVvu5h4h6PtHJwqiibfb-rchN-3m1rNpY99DwfNtQ_at46WUBbB1Ivdk1VZZPrfT9W3pPqOFbZEQo41AgsGLN3dvH6rkTY9-zuBGTByZDVO805ak52YWntAsgyQy2QYzIWlENOd9vvTYvS9xaBtaB-8wEJ1p3gqWkUxUV_0WyRG-A-5m0as4cnJecjqyJIy2-nKxWE1PkThmVzyFyg.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/piracy6/37157</guid>
       <pubDate>Fri, 18 Dec 2026 06:28:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>不会画画的程序员，怎么用代码把 3D 几何体变成动态像素风游戏 | blog 程序员 Jonas Hietala 一直想做类似《模拟城市》的火星题材模拟经营游戏</title>
-      <link>https://t.me/piracy6/37156</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;不会画画的程序员，怎么用代码把 3D 几何体变成动态像素风游戏 | &lt;a href="https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;程序员 Jonas Hietala 一直想做类似《模拟城市》的火星题材模拟经营游戏，但受限于薄弱的美术功底，早年尝试像素画很快就放弃了。他对直接由 AI 生成的图片也颇有排斥——这类图像第一眼还行，细看常有奇怪的伪影，整体观感很难统一。直到他在 Hacker News 上看到一篇讨论用 AI 制作像素风游戏的文章，并顺藤摸瓜了解到完全由代码绘制的 Emberwick 案例，他才决定用 Claude Opus 5.5 试一次另一条路线：不让模型直接画像素图，而是让模型写代码描述建筑几何体，再通过一套渲染管线将其转化为像素风画面。&lt;br/&gt;&lt;br/&gt;这套做法的核心在于“确定性”和“可扩展性”。作者用脚本定义建筑结构，底层是 Rust 实现的 box、tube、ball 等基础几何体函数，上层再封装出 windows、block、greenhouse、tank、dish 等建筑组件。比如一栋带温室的阶梯式住宅，只需要在循环里逐层内缩并放置温室和水箱即可；商业建筑或庭院式楼房也同样通过参数随机化（楼层数、墙体颜色、屋顶材质）快速衍生出大量变体。相比让大模型直接吐出一张静态位图，代码生成让开发者能够精确微调建筑结构，也天然保证了整座城市在比例与风格上的一致。&lt;br/&gt;&lt;br/&gt;从原始几何体到最终的像素画，管线总共分为九个阶段：先构建几何体并体素化，再确定每个像素的位置与表面朝向（法线/高度信息），随后完成光照、阴影和边缘检测处理，接着将明暗结果量化为六个阶梯层级，最后叠加配色。由于整套画面都是动态生成的，场景也能轻松加入传统静态像素图难以实现的交互效果——比如工坊冒出的烟雾、绕着楼宇飞行的照明无人机，甚至是一场刮过火星小镇的沙尘暴。作者还让模型去检索风吹沙子如何在海滩建筑周围堆积的既有研究模型，仅花约 5 分钟就将其实现进了原型里，让沙尘暴过境后能留下符合直觉的积沙分布。&lt;br/&gt;&lt;br/&gt;从结果来看，这种“代码生成几何 + 程序化像素渲染”的路线避开了端到端图像生成的随机抽卡与伪影问题，把美术门槛转化为程序员熟悉的几何与管线工程。不过，它的边界也很清楚：作者坦承自己虽然能看懂九个步骤的大致脉络，但若没有 AI 辅助很难独立推导并实现整套管线；且目前生成出来的像素画细节仍远不如顶尖人类画师手工打磨的作品细腻。但对于独立开发者而言，这套方案至少移除了“因为不会画画而无法推进原型”的最大障碍，用&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/JuCIrJyE6r_UzKSt6bnjyWv6jLVexBwgZ64IrCSx2sOQAaQsroXIcjM5qY5TcLSvM9iWQ6e_XkZm8Gxsw4GnpS74mYajt_kpnyMEUKmVFVZj8You6FtvSkY4NDPsY7SzUgNdfYFTfGWXYfS7DKpVf7B6IdhpP7pZQUXYtFcntQEyfxZ9sRxzTqooNdfEfckG5zBmWNI5Ad9bRaACinb8buHYr9pquhQPb_O6X8QgA7hO3KeO1rc9MD4FrnQfUex9NwvIe16Ov_jRjWVlqR9cEU7Imc4XlAPkHWhu5zEgkCTk8KCQAVfBEx71ZvNdaFw7kIHmLwyTxEL8z0HyY8-6jA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;不会画画的程序员，怎么用代码把 3D 几何体变成动态像素风游戏 | &lt;a href="https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;blog&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;程序员 Jonas Hietala 一直想做类似《模拟城市》的火星题材模拟经营游戏，但受限于薄弱的美术功底，早年尝试像素画很快就放弃了。他对直接由 AI 生成的图片也颇有排斥——这类图像第一眼还行，细看常有奇怪的伪影，整体观感很难统一。直到他在 Hacker News 上看到一篇讨论用 AI 制作像素风游戏的文章，并顺藤摸瓜了解到完全由代码绘制的 Emberwick 案例，他才决定用 Claude Opus 5.5 试一次另一条路线：不让模型直接画像素图，而是让模型写代码描述建筑几何体，再通过一套渲染管线将其转化为像素风画面。&lt;br/&gt;&lt;br/&gt;这套做法的核心在于“确定性”和“可扩展性”。作者用脚本定义建筑结构，底层是 Rust 实现的 box、tube、ball 等基础几何体函数，上层再封装出 windows、block、greenhouse、tank、dish 等建筑组件。比如一栋带温室的阶梯式住宅，只需要在循环里逐层内缩并放置温室和水箱即可；商业建筑或庭院式楼房也同样通过参数随机化（楼层数、墙体颜色、屋顶材质）快速衍生出大量变体。相比让大模型直接吐出一张静态位图，代码生成让开发者能够精确微调建筑结构，也天然保证了整座城市在比例与风格上的一致。&lt;br/&gt;&lt;br/&gt;从原始几何体到最终的像素画，管线总共分为九个阶段：先构建几何体并体素化，再确定每个像素的位置与表面朝向（法线/高度信息），随后完成光照、阴影和边缘检测处理，接着将明暗结果量化为六个阶梯层级，最后叠加配色。由于整套画面都是动态生成的，场景也能轻松加入传统静态像素图难以实现的交互效果——比如工坊冒出的烟雾、绕着楼宇飞行的照明无人机，甚至是一场刮过火星小镇的沙尘暴。作者还让模型去检索风吹沙子如何在海滩建筑周围堆积的既有研究模型，仅花约 5 分钟就将其实现进了原型里，让沙尘暴过境后能留下符合直觉的积沙分布。&lt;br/&gt;&lt;br/&gt;从结果来看，这种“代码生成几何 + 程序化像素渲染”的路线避开了端到端图像生成的随机抽卡与伪影问题，把美术门槛转化为程序员熟悉的几何与管线工程。不过，它的边界也很清楚：作者坦承自己虽然能看懂九个步骤的大致脉络，但若没有 AI 辅助很难独立推导并实现整套管线；且目前生成出来的像素画细节仍远不如顶尖人类画师手工打磨的作品细腻。但对于独立开发者而言，这套方案至少移除了“因为不会画画而无法推进原型”的最大障碍，用&lt;/div&gt;
-&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/JuCIrJyE6r_UzKSt6bnjyWv6jLVexBwgZ64IrCSx2sOQAaQsroXIcjM5qY5TcLSvM9iWQ6e_XkZm8Gxsw4GnpS74mYajt_kpnyMEUKmVFVZj8You6FtvSkY4NDPsY7SzUgNdfYFTfGWXYfS7DKpVf7B6IdhpP7pZQUXYtFcntQEyfxZ9sRxzTqooNdfEfckG5zBmWNI5Ad9bRaACinb8buHYr9pquhQPb_O6X8QgA7hO3KeO1rc9MD4FrnQfUex9NwvIe16Ov_jRjWVlqR9cEU7Imc4XlAPkHWhu5zEgkCTk8KCQAVfBEx71ZvNdaFw7kIHmLwyTxEL8z0HyY8-6jA.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/piracy6/37156</guid>
-      <pubDate>Fri, 18 Dec 2026 06:26:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
