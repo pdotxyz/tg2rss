@@ -6,7 +6,15 @@
     <description>Posts from t.me/ooapps</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 04:53:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:43:18 +0000</lastBuildDate>
+    <item>
+      <title>https://t.me/ooapps/11998 https://apps.apple.com/app/id1236608549</title>
+      <link>https://t.me/ooapps/12907</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://t.me/ooapps/11998" rel="noopener" target="_blank"&gt;https://t.me/ooapps/11998&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id1236608549" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id1236608549&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;a href="https://t.me/ooapps/11998" rel="noopener" target="_blank"&gt;https://t.me/ooapps/11998&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id1236608549" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id1236608549&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/ooapps/12907</guid>
+      <pubDate>Sun, 20 Dec 2026 06:43:18 +0000</pubDate>
+    </item>
     <item>
       <title>Twitter: https://x.com/o0data oO Links: https://kee.so/oops  Limited-Time Free </title>
       <link>https://t.me/ooapps/12906</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;诗有来处 - 收录古典诗、词与曲&lt;br/&gt;&lt;br/&gt;&lt;a href="?q=%23IAP"&gt;#IAP&lt;/a&gt; &lt;a href="?q=%23%E5%86%85%E8%B4%AD%E9%99%90%E5%85%8D"&gt;#内购限免&lt;/a&gt; &lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id6837066635" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id6837066635&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;oO Links: &lt;a href="http://kee.so/oops" rel="noopener" target="_blank"&gt;kee.so/oops&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/ooapps/12887</guid>
       <pubDate>Sat, 19 Dec 2026 10:08:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>WildFocus Pomodoro Study Timer 长焦专注 - 番茄钟计时器 #IAP #内购限免 https://apps.apple.com/a</title>
-      <link>https://t.me/ooapps/12886</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;WildFocus Pomodoro Study Timer&lt;br/&gt;长焦专注 - 番茄钟计时器&lt;br/&gt;&lt;br/&gt;&lt;a href="?q=%23IAP"&gt;#IAP&lt;/a&gt; &lt;a href="?q=%23%E5%86%85%E8%B4%AD%E9%99%90%E5%85%8D"&gt;#内购限免&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id6795837642" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id6795837642&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Redeem 限量兑换&lt;br/&gt;&lt;a href="https://feioustudio.com/wildfocus?l=en&amp;amp;from=reddit" rel="noopener" target="_blank"&gt;https://feioustudio.com/wildfocus?l=en&amp;amp;from=reddit&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;oO Links: &lt;a href="http://kee.so/oops" rel="noopener" target="_blank"&gt;kee.so/oops&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;WildFocus Pomodoro Study Timer&lt;br/&gt;长焦专注 - 番茄钟计时器&lt;br/&gt;&lt;br/&gt;&lt;a href="?q=%23IAP"&gt;#IAP&lt;/a&gt; &lt;a href="?q=%23%E5%86%85%E8%B4%AD%E9%99%90%E5%85%8D"&gt;#内购限免&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://apps.apple.com/app/id6795837642" rel="noopener" target="_blank"&gt;https://apps.apple.com/app/id6795837642&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;Redeem 限量兑换&lt;br/&gt;&lt;a href="https://feioustudio.com/wildfocus?l=en&amp;amp;from=reddit" rel="noopener" target="_blank"&gt;https://feioustudio.com/wildfocus?l=en&amp;amp;from=reddit&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;oO Links: &lt;a href="http://kee.so/oops" rel="noopener" target="_blank"&gt;kee.so/oops&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/ooapps/12886</guid>
-      <pubDate>Sat, 19 Dec 2026 09:57:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
