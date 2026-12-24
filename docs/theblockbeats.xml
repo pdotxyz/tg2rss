@@ -6,7 +6,15 @@
     <description>Posts from t.me/theblockbeats</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 00:48:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:51:02 +0000</lastBuildDate>
+    <item>
+      <title>Ripple与XRPL基金会加速后量子准备：目标2027年Q1提出PQ签名供验证者投票 BlockBeats 消息，12 月 24 日，据 XRPL 官方博客，</title>
+      <link>https://t.me/theblockbeats/213019</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Ripple与XRPL基金会加速后量子准备：目标2027年Q1提出PQ签名供验证者投票&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 24 日，据 XRPL 官方博客，Ripple 与 XRPL 基金会（XRPLF）正在加速 XRP Ledger 的后量子（PQ）准备。在 2026 年概念验证工作的基础上，双方计划在 2027 年第一季度末联合提出后量子签名代码，供验证者审查和投票，主网全面 PQ 过渡将在 2027 年后续推进；更详细的技术路线图预计 2027 年 1 月公布。&lt;br/&gt;&lt;br/&gt;博客称，4 月时原定路线图目标为 2028 年，此后密码学研究进展促使时间表提前。尽管保障 XRPL 的现有密码学目前仍然可靠，但加速后量子准备工作已成为优先事项。全面过渡包括：为保护资金的账户、以及保护共识与服务器连接的验证者构建新的后量子签名；确保账本未来可按需更换签名算法以保持灵活性；更新 XRPL 基础设施，使其在更大后量子签名下维持高性能。Ripple 与 XRPLF 还将为生态参与者提供迁移工具包，用于派生后量子密钥，并就休眠账户及丢失密钥账户提供指引；XRP 持有者目前无需采取任何行动。&lt;br/&gt;&lt;br/&gt;路线图进展方面，Project Eleven 与 Ripple 合作构建了混合签名概念验证，将现有椭圆曲线签名与后量子签名配对，并在 DevNet 上衡量性能影响。XRPLF 在实验性网络 AlphaNet 上测试了四种后量子签名算法，包括 NIST 批准的 ML-DSA；在六个关键过渡中，AlphaNet 未重启网络即持续处理账本，验证了密码保护可演进同时保持网络连续性。&lt;br/&gt;&lt;br/&gt;XRPL 表示其架构在多个方面具备先发优势：账户可在不改变地址或转移资金的情况下分配新签名密钥、禁用原密钥或要求多签，并将在后量子签名前为交易平台、托管方及钱包发布使用该功能的额外预防性指引；XRPL 已并行支持 secp256k1 与 Ed25519 两种签名算法，且每个公钥均标明所用算法，新增量子安全算法可扩展现有设计；XRPL 的验证者投票机制可在规则获批后让所有服务器同时切换，未升级服务器将停止而非沿用旧规则，从而避免网络分裂。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384472?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384472&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Ripple与XRPL基金会加速后量子准备：目标2027年Q1提出PQ签名供验证者投票&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 24 日，据 XRPL 官方博客，Ripple 与 XRPL 基金会（XRPLF）正在加速 XRP Ledger 的后量子（PQ）准备。在 2026 年概念验证工作的基础上，双方计划在 2027 年第一季度末联合提出后量子签名代码，供验证者审查和投票，主网全面 PQ 过渡将在 2027 年后续推进；更详细的技术路线图预计 2027 年 1 月公布。&lt;br/&gt;&lt;br/&gt;博客称，4 月时原定路线图目标为 2028 年，此后密码学研究进展促使时间表提前。尽管保障 XRPL 的现有密码学目前仍然可靠，但加速后量子准备工作已成为优先事项。全面过渡包括：为保护资金的账户、以及保护共识与服务器连接的验证者构建新的后量子签名；确保账本未来可按需更换签名算法以保持灵活性；更新 XRPL 基础设施，使其在更大后量子签名下维持高性能。Ripple 与 XRPLF 还将为生态参与者提供迁移工具包，用于派生后量子密钥，并就休眠账户及丢失密钥账户提供指引；XRP 持有者目前无需采取任何行动。&lt;br/&gt;&lt;br/&gt;路线图进展方面，Project Eleven 与 Ripple 合作构建了混合签名概念验证，将现有椭圆曲线签名与后量子签名配对，并在 DevNet 上衡量性能影响。XRPLF 在实验性网络 AlphaNet 上测试了四种后量子签名算法，包括 NIST 批准的 ML-DSA；在六个关键过渡中，AlphaNet 未重启网络即持续处理账本，验证了密码保护可演进同时保持网络连续性。&lt;br/&gt;&lt;br/&gt;XRPL 表示其架构在多个方面具备先发优势：账户可在不改变地址或转移资金的情况下分配新签名密钥、禁用原密钥或要求多签，并将在后量子签名前为交易平台、托管方及钱包发布使用该功能的额外预防性指引；XRPL 已并行支持 secp256k1 与 Ed25519 两种签名算法，且每个公钥均标明所用算法，新增量子安全算法可扩展现有设计；XRPL 的验证者投票机制可在规则获批后让所有服务器同时切换，未升级服务器将停止而非沿用旧规则，从而避免网络分裂。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384472?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384472&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/theblockbeats/213019</guid>
+      <pubDate>Thu, 24 Dec 2026 00:51:02 +0000</pubDate>
+    </item>
     <item>
       <title>🔍 链上侦探 |  某鲸鱼半月前从Binance提取2,500枚BTC，今日转回亏损约412万美元 BlockBeats 消息，12 月 24 日，据链上分析师</title>
       <link>https://t.me/theblockbeats/213018</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;美国最高法院将于1月8日讨论是否受理Kalshi等平台相关案件，涉及预测市场监管管辖权争议&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 24 日，据加密记者 Eleanor Terrett 披露，美国最高法院定于 1 月 8 日召开会议，讨论是否受理涉及 &lt;a href="http://Kalshi%E3%80%81Crypto.com/" rel="noopener" target="_blank"&gt;Kalshi、Crypto.com&lt;/a&gt; 和 Robinhood 的三起预测市场案件。&lt;br/&gt;&lt;br/&gt;相关案件的核心争议在于，针对体育赛事合约，美国联邦商品法律是否优先于各州博彩法律适用。届时，最高法院 9 名大法官将举行闭门会议，至少需要 4 名大法官同意才能受理案件，也可能将决定推迟至后续会议。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384453?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384453&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/theblockbeats/213000</guid>
       <pubDate>Wed, 23 Dec 2026 16:06:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Coinbase接入AI智能体Muse，支持通过聊天界面发起加密交易 BlockBeats 消息，12 月 23 日，Coinbase 宣布已接入 AI 智能体</title>
-      <link>https://t.me/theblockbeats/212999</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Coinbase接入AI智能体Muse，支持通过聊天界面发起加密交易&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 23 日，Coinbase 宣布已接入 AI 智能体 Muse，用户可直接通过聊天界面查询 Coinbase 投资组合表现、加密资产价格，并让 AI 协助发起交易请求。该功能目前已向美国 Coinbase 用户开放。&lt;br/&gt;&lt;br/&gt;用户可通过 Coinbase 账户授权登录完成连接，无需向 Muse 提供账户密码。所有交易请求均须获得用户批准后才能执行，用户还可在 Coinbase 内设置仅自己有权修改的安全限制。&lt;br/&gt;&lt;br/&gt;此次集成是 Coinbase for Agents 的一部分，该工具套件旨在将 Coinbase 账户与用户日常使用的 AI 智能体连接，同时确保用户对交易保持控制权。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384452?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384452&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;Coinbase接入AI智能体Muse，支持通过聊天界面发起加密交易&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 23 日，Coinbase 宣布已接入 AI 智能体 Muse，用户可直接通过聊天界面查询 Coinbase 投资组合表现、加密资产价格，并让 AI 协助发起交易请求。该功能目前已向美国 Coinbase 用户开放。&lt;br/&gt;&lt;br/&gt;用户可通过 Coinbase 账户授权登录完成连接，无需向 Muse 提供账户密码。所有交易请求均须获得用户批准后才能执行，用户还可在 Coinbase 内设置仅自己有权修改的安全限制。&lt;br/&gt;&lt;br/&gt;此次集成是 Coinbase for Agents 的一部分，该工具套件旨在将 Coinbase 账户与用户日常使用的 AI 智能体连接，同时确保用户对交易保持控制权。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384452?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384452&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/theblockbeats/212999</guid>
-      <pubDate>Wed, 23 Dec 2026 15:49:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
