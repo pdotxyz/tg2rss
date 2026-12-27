@@ -6,7 +6,15 @@
     <description>Posts from t.me/theblockbeats</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 15:49:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:06:02 +0000</lastBuildDate>
+    <item>
+      <title>过去7日CEX净流入2833.31枚BTC BlockBeats 消息，12 月 28 日，据 CoinGlass 数据，过去 7 日 CEX 累计净流入 28</title>
+      <link>https://t.me/theblockbeats/213453</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;过去7日CEX净流入2833.31枚BTC&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 28 日，据 CoinGlass 数据，过去 7 日 CEX 累计净流入 2833.31 枚 BTC，其中净流入量排名前三的 CEX 如下：&lt;br/&gt;&lt;br/&gt;&lt;a href="https://web3.binance.com/referral?ref=QRJ0IWHG" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Binance&lt;/a&gt; 净流入 6605.30 枚 BTC；&lt;br/&gt;&lt;br/&gt;Gemini 净流入 2956.93 枚 BTC；&lt;br/&gt;&lt;br/&gt;Kraken 净流入 1574.83 枚 BTC。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384924?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384924&lt;/a&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;过去7日CEX净流入2833.31枚BTC&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 28 日，据 CoinGlass 数据，过去 7 日 CEX 累计净流入 2833.31 枚 BTC，其中净流入量排名前三的 CEX 如下：&lt;br/&gt;&lt;br/&gt;&lt;a href="https://web3.binance.com/referral?ref=QRJ0IWHG" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Binance&lt;/a&gt; 净流入 6605.30 枚 BTC；&lt;br/&gt;&lt;br/&gt;Gemini 净流入 2956.93 枚 BTC；&lt;br/&gt;&lt;br/&gt;Kraken 净流入 1574.83 枚 BTC。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384924?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384924&lt;/a&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/theblockbeats/213453</guid>
+      <pubDate>Sun, 27 Dec 2026 16:06:02 +0000</pubDate>
+    </item>
     <item>
       <title>香港某AI公司联创坠楼身亡，据称曾用公司资金投资ETF亏损约1亿港元 BlockBeats 消息，12 月 27 日，据香港《星岛头条》报道，香港尖沙咀一间酒店</title>
       <link>https://t.me/theblockbeats/213452</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;OpenAI数学仓库新增8篇预印本，宣称证出完整版BSD猜想&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;a href="https://t.me/OneMillion_AI" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;动察 Beating&lt;/a&gt; AI 快讯，OpenAI 科学家 Dan Roberts 在 X 上宣布，OpenAI 数学仓库新增了 8 篇标为 12 月 25 日的预印本，宣称证出了完整版 BSD 猜想。&lt;br/&gt;&lt;br/&gt;一周前的 12 月 19 日，OpenAI 刚放出 4 篇预印本，宣称证明了有理数域椭圆曲线的 BSD 秩猜想，也就是判断一类方程有多少组独立解，但公式最前面那个首项系数没算出来。这次不仅把首项系数补上了，还把范围从有理数域椭圆曲线扩大到了任意数域上的阿贝尔簇。&lt;br/&gt;&lt;br/&gt;主论文写得很清楚，它只在 s = 1 附近一小块区域证明了 L 函数有定义，一般情形下的全局亚纯延拓和函数方程依然没有解决。&lt;br/&gt;&lt;br/&gt;这次 GitHub 合并新增约 428 万行论文和校验文件，附带 11 个 Lean 机器证明校验项，顺带改了上周一篇配套论文里的一句证明细节，主结论不变。&lt;br/&gt;&lt;br/&gt;这批论文署名只有 OpenAI，未经同行评审，仓库仍将其称为「原始研究数据」。部分衍生结论和外围比对也还没纳入 Lean 验证。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384904?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384904&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/theblockbeats/213434</guid>
       <pubDate>Sun, 27 Dec 2026 09:34:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔍 链上侦探 |  四新建钱包从CEX累计提取约1736万美元VVV BlockBeats 消息，12 月 27 日，据链上分析师 Ai 姨（ @ai_9684</title>
-      <link>https://t.me/theblockbeats/213433</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F948D.png')"&gt;&lt;b&gt;🔍&lt;/b&gt;&lt;/i&gt;  链上侦探 |  四新建钱包从CEX累计提取约1736万美元VVV&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 27 日，据链上分析师 Ai 姨（&lt;a href="https://t.me/ai_9684xtpa" target="_blank"&gt;@ai_9684xtpa&lt;/a&gt;）监测，过去 9 小时，3 个新建钱包从 Coinbase 合计提取 273,447 枚 VVV，价值约 900.3 万美元，提币时均价为 32.92 美元。&lt;br/&gt;&lt;br/&gt;今日早些时候，另一新建钱包从 Bybit 提取 25.1 万枚 VVV，价值约 836 万美元，随后将其全部质押。上述 4 个钱包合计提取约 52.44 万枚 VVV，价值约 1736 万美元。&lt;br/&gt;&lt;br/&gt;过去一个月，在 BTC 和 ETH 表现疲弱的背景下，VVV 逆势上涨 23.62%。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384903?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384903&lt;/a&gt;&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;&lt;b&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F948D.png')"&gt;&lt;b&gt;🔍&lt;/b&gt;&lt;/i&gt;  链上侦探 |  四新建钱包从CEX累计提取约1736万美元VVV&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;BlockBeats 消息，12 月 27 日，据链上分析师 Ai 姨（&lt;a href="https://t.me/ai_9684xtpa" target="_blank"&gt;@ai_9684xtpa&lt;/a&gt;）监测，过去 9 小时，3 个新建钱包从 Coinbase 合计提取 273,447 枚 VVV，价值约 900.3 万美元，提币时均价为 32.92 美元。&lt;br/&gt;&lt;br/&gt;今日早些时候，另一新建钱包从 Bybit 提取 25.1 万枚 VVV，价值约 836 万美元，随后将其全部质押。上述 4 个钱包合计提取约 52.44 万枚 VVV，价值约 1736 万美元。&lt;br/&gt;&lt;br/&gt;过去一个月，在 BTC 和 ETH 表现疲弱的背景下，VVV 逆势上涨 23.62%。&lt;br/&gt;&lt;br/&gt;原文链接 &lt;a href="https://m.theblockbeats.info/flash/384903?from=telegram" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;https://m.theblockbeats.info/flash/384903&lt;/a&gt;&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/theblockbeats/213433</guid>
-      <pubDate>Sun, 27 Dec 2026 09:26:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
