@@ -6,7 +6,15 @@
     <description>Posts from t.me/jichangtj</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 09:21:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:07:56 +0000</lastBuildDate>
+    <item>
+      <title>部分校园网（教育网）对海外IP回程会有RST阻断重置，海外中转的机场或者买VPS自建，校园网的用户有可能用不了。有可能是那些校园网出口统一的网络安全管理策略，可</title>
+      <link>https://t.me/jichangtj/1223</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;部分校园网（教育网）对海外IP回程会有RST阻断重置，海外中转的机场或者买VPS自建，校园网的用户有可能用不了。有可能是那些校园网出口统一的网络安全管理策略，可能和近期不少学校采购校园网跨境监控系统有关。&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;部分校园网（教育网）对海外IP回程会有RST阻断重置，海外中转的机场或者买VPS自建，校园网的用户有可能用不了。有可能是那些校园网出口统一的网络安全管理策略，可能和近期不少学校采购校园网跨境监控系统有关。&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/jichangtj/1223</guid>
+      <pubDate>Mon, 28 Dec 2026 08:07:56 +0000</pubDate>
+    </item>
     <item>
       <title>#Antigravity #反重力 v2.39.0 终于不用必须开虚拟网卡tun模式了，使用系统代理就可以使用了。 changelog</title>
       <link>https://t.me/jichangtj/1221</link>
