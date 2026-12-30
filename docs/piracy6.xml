@@ -6,7 +6,17 @@
     <description>Posts from t.me/piracy6</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 15:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:57:58 +0000</lastBuildDate>
+    <item>
+      <title>攻击者无需身份验证，就能远程使 Linux 服务器崩溃。这个漏洞潜伏在内核中长达 14 年。 一台使用默认设置的 Web 服务器在 48 分钟后宕机。在实验室中</title>
+      <link>https://t.me/piracy6/37308</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;攻击者无需身份验证，就能远程使 Linux 服务器崩溃。这个漏洞潜伏在内核中长达 14 年。&lt;br/&gt;&lt;br/&gt;一台使用默认设置的 Web 服务器在 48 分钟后宕机。在实验室中，这种攻击甚至能在服务器上执行命令。&lt;br/&gt;&lt;br/&gt;Linux 6.12、6.6 和 6.1 仍然没有补丁。&lt;br/&gt;&lt;br/&gt;这个漏洞的编号是 CVE-2026-157840，也称为“ConfusedTCP”。它会影响同时支持 IPv4 和 IPv6 且开放了 TCP 端口的服务器。崩溃测试需要网络允许伪造地址；而实验室中的攻击是在一项关键内核防护措施 KASLR 关闭的情况下进行的。该漏洞已在 Linux 7.4、7.3.11 和 6.18.71 中修复，相关说明还提供了临时缓解措施。&lt;br/&gt;&lt;br/&gt;&lt;a href="https://growthengineer.ai/news/linux-confusedtcp-kernel-bug-allows-remote-memory-corruption-on-default-configs" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Source&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/PaO3TwTGiISYy0VIORMuorzo3vMrwi91PaNGwpdI0m8NOIX0X09w9dw3XR5oRYrT0YI7VXm9J8DjRLDxR0NoITHfV5TM9qS3qLDz9qKmGQkEnyQV-ORY64EJrrw-y4giDd6GGU37pPJBpEUD5zR_I6LULCQ0c5LruGmc5gRe09k_24GJX0yn4X-PKUyF3LgBYHtC8IiTGokA3gzPTDYOznBNyMTEDB_DmL_KZGZzGl3bCS91rAuGw8Az-nX8mGKA-Dfpe_ZEj6IdMu_0YM80BkO7uDM0LUJBJqyRWBEA8J0caky2rT_5jcNaAgP11VjJ6BsePip7EtDWXq-sE8ZyVg.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;攻击者无需身份验证，就能远程使 Linux 服务器崩溃。这个漏洞潜伏在内核中长达 14 年。&lt;br/&gt;&lt;br/&gt;一台使用默认设置的 Web 服务器在 48 分钟后宕机。在实验室中，这种攻击甚至能在服务器上执行命令。&lt;br/&gt;&lt;br/&gt;Linux 6.12、6.6 和 6.1 仍然没有补丁。&lt;br/&gt;&lt;br/&gt;这个漏洞的编号是 CVE-2026-157840，也称为“ConfusedTCP”。它会影响同时支持 IPv4 和 IPv6 且开放了 TCP 端口的服务器。崩溃测试需要网络允许伪造地址；而实验室中的攻击是在一项关键内核防护措施 KASLR 关闭的情况下进行的。该漏洞已在 Linux 7.4、7.3.11 和 6.18.71 中修复，相关说明还提供了临时缓解措施。&lt;br/&gt;&lt;br/&gt;&lt;a href="https://growthengineer.ai/news/linux-confusedtcp-kernel-bug-allows-remote-memory-corruption-on-default-configs" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"&gt;Source&lt;/a&gt;&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/PaO3TwTGiISYy0VIORMuorzo3vMrwi91PaNGwpdI0m8NOIX0X09w9dw3XR5oRYrT0YI7VXm9J8DjRLDxR0NoITHfV5TM9qS3qLDz9qKmGQkEnyQV-ORY64EJrrw-y4giDd6GGU37pPJBpEUD5zR_I6LULCQ0c5LruGmc5gRe09k_24GJX0yn4X-PKUyF3LgBYHtC8IiTGokA3gzPTDYOznBNyMTEDB_DmL_KZGZzGl3bCS91rAuGw8Az-nX8mGKA-Dfpe_ZEj6IdMu_0YM80BkO7uDM0LUJBJqyRWBEA8J0caky2rT_5jcNaAgP11VjJ6BsePip7EtDWXq-sE8ZyVg.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/piracy6/37308</guid>
+      <pubDate>Wed, 30 Dec 2026 05:57:58 +0000</pubDate>
+    </item>
     <item>
       <title>英语学习站点： Engoo 内容看图</title>
       <link>https://t.me/piracy6/37304</link>
