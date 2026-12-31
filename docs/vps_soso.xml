@@ -6,7 +6,17 @@
     <description>Posts from t.me/vps_soso</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 08:22:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:57:50 +0000</lastBuildDate>
+    <item>
+      <title>很多人用最新版的3xui搭建Vless + Reality节点，导入小火箭后发现节点不通。 1、怎么解决？ 先把小火箭更新到最新版，打开小火箭—&gt;设置—&gt;TCP</title>
+      <link>https://t.me/vps_soso/795</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;很多人用最新版的3xui搭建Vless + Reality节点，导入小火箭后发现节点不通。&lt;br/&gt;1、怎么解决？&lt;br/&gt;先把小火箭更新到最新版，打开小火箭—&amp;gt;设置—&amp;gt;TCP：“指纹”选择Chrome155（支持X25519MLKEM768），接着选择“强制使用指纹”。此时，节点就通了。&lt;br/&gt;2、原因：&lt;br/&gt;（1）真实 Chrome / Safari 浏览器都已经升级了后量子混合算法 X25519MLKEM768，所以 Xray从v26.9.8+以后也加入了 X25519MLKEM768，否则防火墙一眼就能识别出这是假浏览器。&lt;br/&gt;（2）但小火箭默认逻辑是节点自带的fp=chrome 优先于全局指纹设置，所以只有打开 “强制使用指纹” 后，小火箭才会直接忽略节点自带的旧chrome，使用支持X25519MLKEM768的Chrome155。&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/MU7SJqdxeyCXejxV-ypY6KJ3YGAI68XycyHEv4KGWeAbOTth_WH0nV6j4f5wQepcH6r-6mzTRfBgciWVEazJUobYDAL3wbLW3L44KMGEBLWO4FRKO0uvZjHas5VFi8vFkLnksEScbETXWYLYyW6J5fg3CqeoanWh7D6QIfanSmksn_wHEmHSE4WWNOs_Ns3LsQ3h7ZG51hLUSKPlLTi42pZCjO4uEPF-k377APbtq4tu19uynuUM4T2Kr5mW7k8ABtjVOghx0ZJPIA36kNM-73U5vx5DATdWhKTGaEIRYI9Bgby1vhhf7tpYMgQpacCvwB7aeol0OvXa4hak0doP7Q.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;很多人用最新版的3xui搭建Vless + Reality节点，导入小火箭后发现节点不通。&lt;br/&gt;1、怎么解决？&lt;br/&gt;先把小火箭更新到最新版，打开小火箭—&amp;gt;设置—&amp;gt;TCP：“指纹”选择Chrome155（支持X25519MLKEM768），接着选择“强制使用指纹”。此时，节点就通了。&lt;br/&gt;2、原因：&lt;br/&gt;（1）真实 Chrome / Safari 浏览器都已经升级了后量子混合算法 X25519MLKEM768，所以 Xray从v26.9.8+以后也加入了 X25519MLKEM768，否则防火墙一眼就能识别出这是假浏览器。&lt;br/&gt;（2）但小火箭默认逻辑是节点自带的fp=chrome 优先于全局指纹设置，所以只有打开 “强制使用指纹” 后，小火箭才会直接忽略节点自带的旧chrome，使用支持X25519MLKEM768的Chrome155。&lt;/div&gt;
+&lt;p&gt;&lt;img src="https://cdn5.telesco.pe/file/MU7SJqdxeyCXejxV-ypY6KJ3YGAI68XycyHEv4KGWeAbOTth_WH0nV6j4f5wQepcH6r-6mzTRfBgciWVEazJUobYDAL3wbLW3L44KMGEBLWO4FRKO0uvZjHas5VFi8vFkLnksEScbETXWYLYyW6J5fg3CqeoanWh7D6QIfanSmksn_wHEmHSE4WWNOs_Ns3LsQ3h7ZG51hLUSKPlLTi42pZCjO4uEPF-k377APbtq4tu19uynuUM4T2Kr5mW7k8ABtjVOghx0ZJPIA36kNM-73U5vx5DATdWhKTGaEIRYI9Bgby1vhhf7tpYMgQpacCvwB7aeol0OvXa4hak0doP7Q.jpg" alt="Telegram post image" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/vps_soso/795</guid>
+      <pubDate>Thu, 31 Dec 2026 11:57:50 +0000</pubDate>
+    </item>
     <item>
       <title>计划维护：洛杉矶路由器400G升级 提示信息 · 进行中 · 2026-12-29 08:20 UTC 第二阶段（Phase 2）更新 —— 核心边界路由器 4</title>
       <link>https://t.me/vps_soso/794</link>
@@ -162,14 +172,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DMIT: 库存先暂时关闭，因为现在整体客服和开通的延迟压力有点大了。等大概1～2天后我们会根据实际负载再次开放。&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/vps_soso/773</guid>
       <pubDate>Tue, 15 Dec 2026 10:34:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>DMIT今年圣诞或许还会放货，但不是洛杉矶了。</title>
-      <link>https://t.me/vps_soso/772</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DMIT今年圣诞或许还会放货，但不是洛杉矶了。&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;DMIT今年圣诞或许还会放货，但不是洛杉矶了。&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/vps_soso/772</guid>
-      <pubDate>Tue, 15 Dec 2026 09:15:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
