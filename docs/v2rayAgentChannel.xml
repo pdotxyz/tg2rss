@@ -6,7 +6,15 @@
     <description>Posts from t.me/v2rayAgentChannel</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 03:45:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:53:24 +0000</lastBuildDate>
+    <item>
+      <title>2027新年快乐 🎉 🎉 🎉</title>
+      <link>https://t.me/v2rayAgentChannel/2207</link>
+      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;2027新年快乐&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"&gt;&lt;b&gt;🎉&lt;/b&gt;&lt;/i&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"&gt;&lt;b&gt;🎉&lt;/b&gt;&lt;/i&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"&gt;&lt;b&gt;🎉&lt;/b&gt;&lt;/i&gt;&lt;/div&gt;</description>
+      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;2027新年快乐&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"&gt;&lt;b&gt;🎉&lt;/b&gt;&lt;/i&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"&gt;&lt;b&gt;🎉&lt;/b&gt;&lt;/i&gt;&lt;i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')"&gt;&lt;b&gt;🎉&lt;/b&gt;&lt;/i&gt;&lt;/div&gt;</content:encoded>
+      <guid isPermaLink="false">https://t.me/v2rayAgentChannel/2207</guid>
+      <pubDate>Thu, 31 Dec 2026 16:53:24 +0000</pubDate>
+    </item>
     <item>
       <title>https://github.com/freeferry/freeferry-proxy 群里frank大佬( @Frank2019_me )开发的代理客户端，</title>
       <link>https://t.me/v2rayAgentChannel/2206</link>
@@ -158,14 +166,6 @@
       <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;ZgoCloud补货新洛杉矶三网精品线路机，上游netlab，机器总体还是不错的，算是比较便宜的三网精品机了，支持3天内流量不超过10G全额退款：&lt;br/&gt;&lt;br/&gt;线路：CN2 + 9929 + CMIN2&lt;br/&gt;&lt;br/&gt;1 Core AMD&lt;br/&gt;1 GB DDR4 RAM&lt;br/&gt;10G NVMe SSD&lt;br/&gt;1 IPV4&lt;br/&gt;500G/Month/200Mbps&lt;br/&gt;$52 USD / Year&lt;br/&gt;购买：&lt;a href="https://clients.zgovps.com/?cmd=cart&amp;amp;action=add&amp;amp;affid=1584&amp;amp;id=134" rel="noopener" target="_blank"&gt;https://clients.zgovps.com/?cmd=cart&amp;amp;action=add&amp;amp;affid=1584&amp;amp;id=134&lt;/a&gt;&lt;br/&gt;&lt;br/&gt;2 Cores AMD&lt;br/&gt;2 GB DDR4 RAM&lt;br/&gt;20G NVMe SSD&lt;br/&gt;1 IPV4&lt;br/&gt;1T/Month/200Mbps&lt;br/&gt;$96 USD / Year&lt;br/&gt;购买：&lt;a href="https://clients.zgovps.com/?cmd=cart&amp;amp;action=add&amp;amp;affid=1584&amp;amp;id=136" rel="noopener" target="_blank"&gt;https://clients.zgovps.com/?cmd=cart&amp;amp;action=add&amp;amp;affid=1584&amp;amp;id=136&lt;/a&gt;&lt;/div&gt;</content:encoded>
       <guid isPermaLink="false">https://t.me/v2rayAgentChannel/2167</guid>
       <pubDate>Sat, 14 Nov 2026 13:11:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>丢包严重！</title>
-      <link>https://t.me/v2rayAgentChannel/2165</link>
-      <description>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;丢包严重！&lt;/div&gt;</description>
-      <content:encoded>&lt;div class="tgme_widget_message_text js-message_text" dir="auto"&gt;丢包严重！&lt;/div&gt;</content:encoded>
-      <guid isPermaLink="false">https://t.me/v2rayAgentChannel/2165</guid>
-      <pubDate>Sat, 14 Nov 2026 13:02:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
